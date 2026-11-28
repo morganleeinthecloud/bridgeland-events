@@ -1,111 +1,16 @@
 {
  "version": 1,
- "generatedAt": "2026-11-27T07:30:17-07:00",
- "scannedAt": "2026-11-27T07:30:17-07:00",
+ "generatedAt": "2026-11-28T07:30:17-07:00",
+ "scannedAt": "2026-11-28T07:30:17-07:00",
  "window": {
-  "from": "2026-11-20",
+  "from": "2026-11-21",
   "to": "2027-01-29"
  },
  "counts": {
-  "total": 51,
+  "total": 48,
   "new": 1
  },
  "events": [
-  {
-   "id": "gc:726",
-   "title": "Tiny Tots Co-op Playgroup",
-   "start": "2026-11-20T11:00:00-07:00",
-   "end": "2026-11-20T12:30:00-07:00",
-   "allDay": false,
-   "timezone": "America/Edmonton",
-   "neighborhood": "renfrew",
-   "category": "family",
-   "source": {
-    "kind": "community-site",
-    "name": "Renfrew CA \u00b7 getcommunal",
-    "url": "https://renfrew.getcommunal.com/parent_programs"
-   },
-   "description": "Co-op playgroup for toddlers and their caregivers, weekly in the West Hall.",
-   "venue": {
-    "name": "Renfrew Community Association \u2014 West Hall",
-    "address": "811 Radford Rd NE"
-   },
-   "recurrence": {
-    "label": "weekly, Fridays 11am-12:30pm",
-    "seriesId": "renfrew-tiny-tots"
-   },
-   "firstSeen": "2026-11-16T07:02:31-07:00",
-   "lastSeen": "2026-11-16T07:30:13-07:00",
-   "status": "upcoming"
-  },
-  {
-   "id": "gc:4874",
-   "title": "Community Pub Night",
-   "start": "2026-11-20T18:00:00-07:00",
-   "end": "2026-11-20T22:00:00-07:00",
-   "allDay": false,
-   "timezone": "America/Edmonton",
-   "neighborhood": "renfrew",
-   "category": "social",
-   "source": {
-    "kind": "community-site",
-    "name": "Renfrew CA \u00b7 getcommunal",
-    "url": "https://renfrew.getcommunal.com/parent_programs"
-   },
-   "description": "Friday night out in the Renfrew Social Room - cheap drinks, shuffleboard, pool, foosball, darts and board games; minors welcome with a parent.",
-   "firstSeen": "2026-10-16T08:15:00-06:00",
-   "lastSeen": "2026-10-16T08:30:03-06:00",
-   "status": "upcoming",
-   "venue": {
-    "name": "Renfrew Community Association (Social Room)",
-    "address": "811 Radford Road NE"
-   },
-   "recurrence": {
-    "label": "every Friday",
-    "seriesId": "renfrew-pub-night"
-   }
-  },
-  {
-   "id": "gc:2173",
-   "title": "Renfrew Community Association AGM",
-   "start": "2026-11-20T19:00:00-07:00",
-   "end": "2026-11-20T21:00:00-07:00",
-   "allDay": false,
-   "timezone": "America/Edmonton",
-   "neighborhood": "renfrew",
-   "category": "civic",
-   "source": {
-    "kind": "community-site",
-    "name": "Renfrew CA \u00b7 getcommunal",
-    "url": "https://renfrew.getcommunal.com/parent_programs"
-   },
-   "description": "Annual General Meeting: President's and Treasurer's reports, bylaw updates and election of the Board. Voting requires an active RCA membership held 30 days prior.",
-   "firstSeen": "2026-10-16T08:15:00-06:00",
-   "lastSeen": "2026-10-16T08:30:03-06:00",
-   "status": "upcoming",
-   "venue": {
-    "name": "Renfrew Community Hall",
-    "address": "811 Radford Road NE"
-   }
-  },
-  {
-   "id": "fb:renfrewca:silent-auction-1120",
-   "title": "RCA Online Silent Auction (closes at the AGM)",
-   "start": "2026-11-20T19:00:00-07:00",
-   "allDay": false,
-   "neighborhood": "renfrew",
-   "category": "fundraiser",
-   "description": "Online silent auction of local business donations, artwork and Renfrew history pieces; bidding closes at the AGM on Fri Nov 20. Bid at renfrewyyc.ca.",
-   "source": {
-    "kind": "facebook-page",
-    "name": "Renfrew Community Association",
-    "url": "https://www.facebook.com/renfrewca/"
-   },
-   "firstSeen": "2026-11-09T08:15:00-07:00",
-   "status": "upcoming",
-   "timezone": "America/Edmonton",
-   "lastSeen": "2026-11-09T07:30:11-07:00"
-  },
   {
    "id": "fb:brcacalgary:sewschool-stitch-1121",
    "title": "Sew School: Stitch (machine sewing, ages 9-12)",
@@ -578,6 +483,29 @@
    "status": "upcoming",
    "timezone": "America/Edmonton",
    "lastSeen": "2026-11-17T07:30:14-07:00"
+  },
+  {
+   "id": "fb:6347923513:juniorjewels-1129",
+   "title": "Junior Jewels Children's Holiday Market",
+   "start": "2026-11-29T13:00:00-07:00",
+   "end": "2026-11-29T16:00:00-07:00",
+   "allDay": false,
+   "neighborhood": "bridgeland",
+   "category": "market",
+   "venue": {
+    "name": "St. Andrew's Heights Community Centre"
+   },
+   "cost": "All items under $10",
+   "description": "Kids 0-10 shop for family gifts with a Junior Jewels shopping assistant, then have them wrapped; parents wait outside.",
+   "source": {
+    "kind": "facebook-group",
+    "name": "Bridgeland/Riverside",
+    "url": "https://www.facebook.com/groups/6347923513/"
+   },
+   "firstSeen": "2026-11-28T08:00:00-07:00",
+   "status": "upcoming",
+   "timezone": "America/Edmonton",
+   "lastSeen": "2026-11-28T07:30:17-07:00"
   },
   {
    "id": "fb:brcacalgary:seniors-yoga-1130",

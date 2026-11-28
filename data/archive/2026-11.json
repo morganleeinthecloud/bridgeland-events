@@ -371,6 +371,47 @@
    "name": "Renfrew Social Room"
   }
  },
+ "fb:renfrewca:silent-auction-1120": {
+  "allDay": false,
+  "category": "fundraiser",
+  "description": "Online silent auction of local business donations, artwork and Renfrew history pieces; bidding closes at the AGM on Fri Nov 20. Bid at renfrewyyc.ca.",
+  "firstSeen": "2026-11-09T08:15:00-07:00",
+  "id": "fb:renfrewca:silent-auction-1120",
+  "lastSeen": "2026-11-09T07:30:11-07:00",
+  "neighborhood": "renfrew",
+  "source": {
+   "kind": "facebook-page",
+   "name": "Renfrew Community Association",
+   "url": "https://www.facebook.com/renfrewca/"
+  },
+  "start": "2026-11-20T19:00:00-07:00",
+  "status": "upcoming",
+  "timezone": "America/Edmonton",
+  "title": "RCA Online Silent Auction (closes at the AGM)"
+ },
+ "gc:2173": {
+  "allDay": false,
+  "category": "civic",
+  "description": "Annual General Meeting: President's and Treasurer's reports, bylaw updates and election of the Board. Voting requires an active RCA membership held 30 days prior.",
+  "end": "2026-11-20T21:00:00-07:00",
+  "firstSeen": "2026-10-16T08:15:00-06:00",
+  "id": "gc:2173",
+  "lastSeen": "2026-10-16T08:30:03-06:00",
+  "neighborhood": "renfrew",
+  "source": {
+   "kind": "community-site",
+   "name": "Renfrew CA \u00b7 getcommunal",
+   "url": "https://renfrew.getcommunal.com/parent_programs"
+  },
+  "start": "2026-11-20T19:00:00-07:00",
+  "status": "upcoming",
+  "timezone": "America/Edmonton",
+  "title": "Renfrew Community Association AGM",
+  "venue": {
+   "address": "811 Radford Road NE",
+   "name": "Renfrew Community Hall"
+  }
+ },
  "gc:4252": {
   "allDay": false,
   "category": "class",
@@ -494,6 +535,33 @@
    "name": "Renfrew Social Room, Renfrew Community Association"
   }
  },
+ "gc:4874": {
+  "allDay": false,
+  "category": "social",
+  "description": "Friday night out in the Renfrew Social Room - cheap drinks, shuffleboard, pool, foosball, darts and board games; minors welcome with a parent.",
+  "end": "2026-11-20T22:00:00-07:00",
+  "firstSeen": "2026-10-16T08:15:00-06:00",
+  "id": "gc:4874",
+  "lastSeen": "2026-10-16T08:30:03-06:00",
+  "neighborhood": "renfrew",
+  "recurrence": {
+   "label": "every Friday",
+   "seriesId": "renfrew-pub-night"
+  },
+  "source": {
+   "kind": "community-site",
+   "name": "Renfrew CA \u00b7 getcommunal",
+   "url": "https://renfrew.getcommunal.com/parent_programs"
+  },
+  "start": "2026-11-20T18:00:00-07:00",
+  "status": "upcoming",
+  "timezone": "America/Edmonton",
+  "title": "Community Pub Night",
+  "venue": {
+   "address": "811 Radford Road NE",
+   "name": "Renfrew Community Association (Social Room)"
+  }
+ },
  "gc:5008": {
   "allDay": false,
   "category": "civic",
@@ -514,6 +582,33 @@
   "title": "Renfrew Community Conversation: Green Calgary - Managing Your Food Waste",
   "venue": {
    "name": "Renfrew Community Association"
+  }
+ },
+ "gc:726": {
+  "allDay": false,
+  "category": "family",
+  "description": "Co-op playgroup for toddlers and their caregivers, weekly in the West Hall.",
+  "end": "2026-11-20T12:30:00-07:00",
+  "firstSeen": "2026-11-16T07:02:31-07:00",
+  "id": "gc:726",
+  "lastSeen": "2026-11-16T07:30:13-07:00",
+  "neighborhood": "renfrew",
+  "recurrence": {
+   "label": "weekly, Fridays 11am-12:30pm",
+   "seriesId": "renfrew-tiny-tots"
+  },
+  "source": {
+   "kind": "community-site",
+   "name": "Renfrew CA \u00b7 getcommunal",
+   "url": "https://renfrew.getcommunal.com/parent_programs"
+  },
+  "start": "2026-11-20T11:00:00-07:00",
+  "status": "upcoming",
+  "timezone": "America/Edmonton",
+  "title": "Tiny Tots Co-op Playgroup",
+  "venue": {
+   "address": "811 Radford Rd NE",
+   "name": "Renfrew Community Association \u2014 West Hall"
   }
  },
  "web:brca-seniorgames-1104": {
