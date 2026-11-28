@@ -377,7 +377,7 @@
   "description": "Online silent auction of local business donations, artwork and Renfrew history pieces; bidding closes at the AGM on Fri Nov 20. Bid at renfrewyyc.ca.",
   "firstSeen": "2026-11-09T08:15:00-07:00",
   "id": "fb:renfrewca:silent-auction-1120",
-  "lastSeen": "2026-11-28T08:30:17-07:00",
+  "lastSeen": "2026-11-28T09:30:17-07:00",
   "neighborhood": "renfrew",
   "source": {
    "kind": "facebook-page",
@@ -396,7 +396,7 @@
   "end": "2026-11-20T21:00:00-07:00",
   "firstSeen": "2026-10-16T08:15:00-06:00",
   "id": "gc:2173",
-  "lastSeen": "2026-11-28T08:30:17-07:00",
+  "lastSeen": "2026-11-28T09:30:17-07:00",
   "neighborhood": "renfrew",
   "source": {
    "kind": "community-site",
@@ -542,7 +542,7 @@
   "end": "2026-11-20T22:00:00-07:00",
   "firstSeen": "2026-10-16T08:15:00-06:00",
   "id": "gc:4874",
-  "lastSeen": "2026-11-28T08:30:17-07:00",
+  "lastSeen": "2026-11-28T09:30:17-07:00",
   "neighborhood": "renfrew",
   "recurrence": {
    "label": "every Friday",
@@ -591,7 +591,7 @@
   "end": "2026-11-20T12:30:00-07:00",
   "firstSeen": "2026-11-16T07:02:31-07:00",
   "id": "gc:726",
-  "lastSeen": "2026-11-28T08:30:17-07:00",
+  "lastSeen": "2026-11-28T09:30:17-07:00",
   "neighborhood": "renfrew",
   "recurrence": {
    "label": "weekly, Fridays 11am-12:30pm",
