@@ -1,38 +1,16 @@
 {
  "version": 1,
- "generatedAt": "2026-11-28T09:30:17-07:00",
- "scannedAt": "2026-11-28T09:30:17-07:00",
+ "generatedAt": "2026-11-29T07:30:17-07:00",
+ "scannedAt": "2026-11-29T07:30:17-07:00",
  "window": {
-  "from": "2026-11-21",
+  "from": "2026-11-22",
   "to": "2027-01-29"
  },
  "counts": {
-  "total": 48,
-  "new": 4
+  "total": 50,
+  "new": 3
  },
  "events": [
-  {
-   "id": "fb:brcacalgary:sewschool-stitch-1121",
-   "title": "Sew School: Stitch (machine sewing, ages 9-12)",
-   "start": "2026-11-21T00:00:00-07:00",
-   "allDay": true,
-   "timezone": "America/Edmonton",
-   "neighborhood": "bridgeland",
-   "category": "class",
-   "venue": {
-    "name": "Bridgeland Riverside Community Center",
-    "address": "917 Centre Ave NE"
-   },
-   "description": "Machine-sewing session 2 of 3 (Nov 14, 21 & 28), ages 9-12, at the community centre. Registration at sewschoolcalgary.com.",
-   "source": {
-    "kind": "facebook-page",
-    "name": "BRCA (Bridgeland-Riverside Community Association)",
-    "url": "https://www.facebook.com/BRCACalgary/"
-   },
-   "firstSeen": "2026-10-07T08:20:00-06:00",
-   "lastSeen": "2026-10-07T08:30:00-06:00",
-   "status": "upcoming"
-  },
   {
    "id": "web:brca-mosaic-1122",
    "title": "Seniors Mosaic Art Unveiling & Holiday Card Making",
@@ -572,12 +550,12 @@
    "category": "outdoors",
    "venue": {
     "name": "BRCA Hall",
-    "address": "917 Centre Ave NE, Calgary"
+    "address": "917 Centre Ave NE"
    },
-   "description": "Weekly Tuesday evening neighbourhood walk.",
+   "description": "Weekly Tuesday evening neighbourhood walk, meet at BRCA Hall.",
    "source": {
     "kind": "community-site",
-    "name": "Bridgeland-Riverside CA",
+    "name": "BRCA",
     "url": "https://brcacalgary.org/"
    },
    "recurrence": {
@@ -587,7 +565,8 @@
    "firstSeen": "2026-11-26T07:03:05-07:00",
    "status": "upcoming",
    "timezone": "America/Edmonton",
-   "lastSeen": "2026-11-26T07:30:17-07:00"
+   "lastSeen": "2026-11-29T07:30:17-07:00",
+   "end": "2026-12-01T19:45:00-07:00"
   },
   {
    "id": "web:brca-seniorgames-1202",
@@ -598,13 +577,13 @@
    "neighborhood": "bridgeland",
    "category": "social",
    "venue": {
-    "name": "BRCA Hall (upstairs)",
+    "name": "BRCA Hall",
     "address": "917 Centre Ave NE"
    },
-   "description": "Drop-in seniors games afternoon at the community hall.",
+   "description": "Drop-in games for seniors, BRCA Hall upstairs.",
    "source": {
     "kind": "community-site",
-    "name": "Bridgeland-Riverside CA",
+    "name": "BRCA",
     "url": "https://brcacalgary.org/"
    },
    "recurrence": {
@@ -614,7 +593,7 @@
    "firstSeen": "2026-10-19T08:02:29-06:00",
    "status": "upcoming",
    "timezone": "America/Edmonton",
-   "lastSeen": "2026-10-19T08:30:04-06:00"
+   "lastSeen": "2026-11-29T07:30:17-07:00"
   },
   {
    "id": "fb:brcacalgary:seniors-qigong-1202",
@@ -682,18 +661,18 @@
    "category": "social",
    "venue": {
     "name": "BRCA Hall",
-    "address": "917 Centre Ave NE, Calgary"
+    "address": "917 Centre Ave NE"
    },
-   "description": "Seniors holiday party at the community hall; the association lists this as a new date.",
+   "description": "Seniors holiday party; register by emailing programs@brcacalgary.org.",
    "source": {
     "kind": "community-site",
-    "name": "Bridgeland-Riverside CA",
+    "name": "BRCA",
     "url": "https://brcacalgary.org/"
    },
    "firstSeen": "2026-10-24T08:05:00-06:00",
    "status": "upcoming",
    "timezone": "America/Edmonton",
-   "lastSeen": "2026-10-24T08:30:06-06:00"
+   "lastSeen": "2026-11-29T07:30:17-07:00"
   },
   {
    "id": "gc:5567",
@@ -706,12 +685,12 @@
    "category": "family",
    "source": {
     "kind": "community-site",
-    "name": "Renfrew CA \u00b7 getcommunal",
+    "name": "Renfrew Community Association (getcommunal)",
     "url": "https://renfrew.getcommunal.com/parent_programs"
    },
-   "description": "Co-op playgroup for toddlers and their caregivers, weekly in the West Hall.",
+   "description": "Parented playgroup for toddlers at Renfrew West Hall.",
    "venue": {
-    "name": "Renfrew Community Association \u2014 West Hall",
+    "name": "Renfrew Community Association - West Hall (Lower)",
     "address": "811 Radford Rd NE"
    },
    "recurrence": {
@@ -719,7 +698,7 @@
     "seriesId": "renfrew-tiny-tots"
    },
    "firstSeen": "2026-11-16T07:02:31-07:00",
-   "lastSeen": "2026-11-16T07:30:13-07:00",
+   "lastSeen": "2026-11-29T07:30:17-07:00",
    "status": "upcoming"
   },
   {
@@ -733,16 +712,16 @@
    "category": "social",
    "source": {
     "kind": "community-site",
-    "name": "Renfrew CA \u00b7 getcommunal",
+    "name": "Renfrew Community Association (getcommunal)",
     "url": "https://renfrew.getcommunal.com/parent_programs"
    },
-   "description": "Friday night out in the Renfrew Social Room - cheap drinks, shuffleboard, pool, foosball, darts and board games; minors welcome with a parent.",
+   "description": "Friday pub night in the Renfrew Social Room; members and guests.",
    "firstSeen": "2026-10-16T08:15:00-06:00",
-   "lastSeen": "2026-10-16T08:30:03-06:00",
+   "lastSeen": "2026-11-29T07:30:17-07:00",
    "status": "upcoming",
    "venue": {
-    "name": "Renfrew Community Association (Social Room)",
-    "address": "811 Radford Road NE"
+    "name": "Renfrew Community Association",
+    "address": "811 Radford Rd NE"
    },
    "recurrence": {
     "label": "every Friday",
@@ -761,16 +740,16 @@
     "name": "BRCA Hall",
     "address": "917 Centre Ave NE"
    },
-   "description": "Holiday edition of the Bridgeland Riverside Farmers Market; vendor applications open online.",
+   "description": "Holiday edition of the Bridgeland Riverside Farmers Market.",
    "source": {
     "kind": "community-site",
-    "name": "Bridgeland-Riverside CA",
+    "name": "BRCA",
     "url": "https://brcacalgary.org/"
    },
    "firstSeen": "2026-10-19T08:02:29-06:00",
    "status": "upcoming",
    "timezone": "America/Edmonton",
-   "lastSeen": "2026-10-19T08:30:04-06:00"
+   "lastSeen": "2026-11-29T07:30:17-07:00"
   },
   {
    "id": "fb:brcacalgary:seniors-yoga-1207",
@@ -918,16 +897,16 @@
    "category": "social",
    "source": {
     "kind": "community-site",
-    "name": "Renfrew CA \u00b7 getcommunal",
+    "name": "Renfrew Community Association (getcommunal)",
     "url": "https://renfrew.getcommunal.com/parent_programs"
    },
-   "description": "Friday night out in the Renfrew Social Room - cheap drinks, shuffleboard, pool, foosball, darts and board games; minors welcome with a parent.",
+   "description": "Friday pub night in the Renfrew Social Room; members and guests.",
    "firstSeen": "2026-10-16T08:15:00-06:00",
-   "lastSeen": "2026-10-16T08:30:03-06:00",
+   "lastSeen": "2026-11-29T07:30:17-07:00",
    "status": "upcoming",
    "venue": {
-    "name": "Renfrew Community Association (Social Room)",
-    "address": "811 Radford Road NE"
+    "name": "Renfrew Community Association",
+    "address": "811 Radford Rd NE"
    },
    "recurrence": {
     "label": "every Friday",
@@ -943,13 +922,13 @@
    "neighborhood": "bridgeland",
    "category": "social",
    "venue": {
-    "name": "BRCA Hall (upstairs)",
+    "name": "BRCA Hall",
     "address": "917 Centre Ave NE"
    },
-   "description": "Drop-in seniors games afternoon at the community hall.",
+   "description": "Drop-in games for seniors, BRCA Hall upstairs.",
    "source": {
     "kind": "community-site",
-    "name": "Bridgeland-Riverside CA",
+    "name": "BRCA",
     "url": "https://brcacalgary.org/"
    },
    "recurrence": {
@@ -959,7 +938,7 @@
    "firstSeen": "2026-10-19T08:02:29-06:00",
    "status": "upcoming",
    "timezone": "America/Edmonton",
-   "lastSeen": "2026-10-19T08:30:04-06:00"
+   "lastSeen": "2026-11-29T07:30:17-07:00"
   },
   {
    "id": "fb:brcacalgary:seniors-qigong-1216",
@@ -1028,16 +1007,16 @@
    "category": "social",
    "source": {
     "kind": "community-site",
-    "name": "Renfrew CA \u00b7 getcommunal",
+    "name": "Renfrew Community Association (getcommunal)",
     "url": "https://renfrew.getcommunal.com/parent_programs"
    },
-   "description": "Friday night out in the Renfrew Social Room - cheap drinks, shuffleboard, pool, foosball, darts and board games; minors welcome with a parent.",
+   "description": "Christmas-sweater pub night in the Renfrew Social Room.",
    "firstSeen": "2026-10-16T08:15:00-06:00",
-   "lastSeen": "2026-10-16T08:30:03-06:00",
+   "lastSeen": "2026-11-29T07:30:17-07:00",
    "status": "upcoming",
    "venue": {
-    "name": "Renfrew Community Association (Social Room)",
-    "address": "811 Radford Road NE"
+    "name": "Renfrew Community Association",
+    "address": "811 Radford Rd NE"
    },
    "recurrence": {
     "label": "every Friday",
@@ -1052,16 +1031,20 @@
    "allDay": false,
    "neighborhood": "renfrew",
    "category": "family",
-   "description": "Holiday pageant performed by community children (6-7pm), followed by a festive gathering with treats and neighbour connection (7-8pm).",
+   "description": "Holiday pageant at the Renfrew Community Association.",
    "source": {
     "kind": "community-site",
-    "name": "Renfrew Community Association",
+    "name": "Renfrew Community Association (getcommunal)",
     "url": "https://renfrew.getcommunal.com/parent_programs"
    },
    "firstSeen": "2026-11-08T08:05:00-07:00",
    "status": "upcoming",
    "timezone": "America/Edmonton",
-   "lastSeen": "2026-11-08T07:30:11-07:00"
+   "lastSeen": "2026-11-29T07:30:17-07:00",
+   "venue": {
+    "name": "Renfrew Community Association",
+    "address": "811 Radford Rd NE"
+   }
   },
   {
    "id": "gc:5325",
@@ -1072,19 +1055,19 @@
    "neighborhood": "renfrew",
    "category": "social",
    "venue": {
-    "name": "Renfrew Community Association Pub",
+    "name": "Renfrew Community Association",
     "address": "811 Radford Rd NE"
    },
-   "description": "Award-winning Alberta folk singer-songwriter T. Buckley plays the RCA Pub; doors 6pm, first set 7:30pm, 18+.",
+   "description": "Live music in the Renfrew pub with T. Buckley.",
    "source": {
     "kind": "community-site",
-    "name": "Renfrew Community Association",
+    "name": "Renfrew Community Association (getcommunal)",
     "url": "https://renfrew.getcommunal.com/parent_programs"
    },
    "firstSeen": "2026-11-09T08:15:00-07:00",
    "status": "upcoming",
    "timezone": "America/Edmonton",
-   "lastSeen": "2026-11-09T07:30:11-07:00"
+   "lastSeen": "2026-11-29T07:30:17-07:00"
   },
   {
    "id": "web:renfrew-sewcial-0108",
@@ -1124,28 +1107,27 @@
    "end": "2027-01-20T21:00:00-07:00"
   },
   {
-   "id": "gc:5473",
-   "title": "Sewcial Club",
-   "start": "2027-01-21T18:00:00-07:00",
-   "end": "2027-01-21T20:30:00-07:00",
+   "id": "gc:5562",
+   "title": "Community Conversation: Alpha House",
+   "start": "2027-01-20T19:00:00-07:00",
+   "end": "2027-01-20T21:00:00-07:00",
    "allDay": false,
-   "timezone": "America/Edmonton",
    "neighborhood": "renfrew",
-   "category": "class",
+   "category": "civic",
+   "description": "Community conversation with Alpha House at the Renfrew CA.",
    "source": {
     "kind": "community-site",
-    "name": "Renfrew CA \u00b7 getcommunal",
+    "name": "Renfrew Community Association (getcommunal)",
     "url": "https://renfrew.getcommunal.com/parent_programs"
    },
-   "cost": "",
-   "description": "Crafting social at the Renfrew CA: bring your sewing machine and current project, share skills and sip while you sew.",
+   "firstSeen": "2026-11-29T08:00:00-07:00",
+   "status": "upcoming",
    "venue": {
     "name": "Renfrew Community Association",
     "address": "811 Radford Rd NE"
    },
-   "firstSeen": "2026-11-21T07:05:00-07:00",
-   "lastSeen": "2026-11-21T07:30:15-07:00",
-   "status": "upcoming"
+   "timezone": "America/Edmonton",
+   "lastSeen": "2026-11-29T07:30:17-07:00"
   },
   {
    "id": "web:renfrew-packwalk-0121",
@@ -1171,6 +1153,28 @@
    }
   },
   {
+   "id": "gc:5472",
+   "title": "Pack Walk",
+   "start": "2027-01-21T18:30:00-07:00",
+   "end": "2027-01-21T20:30:00-07:00",
+   "allDay": false,
+   "neighborhood": "renfrew",
+   "category": "outdoors",
+   "description": "Neighbourhood dog walk meeting on the Renfrew front lawn.",
+   "source": {
+    "kind": "community-site",
+    "name": "Renfrew Community Association (getcommunal)",
+    "url": "https://renfrew.getcommunal.com/parent_programs"
+   },
+   "firstSeen": "2026-11-29T08:00:00-07:00",
+   "status": "upcoming",
+   "venue": {
+    "name": "Renfrew Community Association Front Lawn (8th Ave side)"
+   },
+   "timezone": "America/Edmonton",
+   "lastSeen": "2026-11-29T07:30:17-07:00"
+  },
+  {
    "id": "web:renfrew-trivia-0122",
    "title": "Family Trivia Night",
    "start": "2027-01-22T00:00:00-07:00",
@@ -1187,6 +1191,53 @@
    "status": "upcoming",
    "timezone": "America/Edmonton",
    "lastSeen": "2026-11-08T07:30:11-07:00"
+  },
+  {
+   "id": "gc:5473",
+   "title": "Sewcial Club",
+   "start": "2027-01-22T18:00:00-07:00",
+   "end": "2027-01-22T20:30:00-07:00",
+   "allDay": false,
+   "timezone": "America/Edmonton",
+   "neighborhood": "renfrew",
+   "category": "class",
+   "source": {
+    "kind": "community-site",
+    "name": "Renfrew Community Association (getcommunal)",
+    "url": "https://renfrew.getcommunal.com/parent_programs"
+   },
+   "cost": "",
+   "description": "Social sewing and crafting evening at the Renfrew CA.",
+   "venue": {
+    "name": "Renfrew Community Association",
+    "address": "811 Radford Rd NE"
+   },
+   "firstSeen": "2026-11-21T07:05:00-07:00",
+   "lastSeen": "2026-11-29T07:30:17-07:00",
+   "status": "upcoming"
+  },
+  {
+   "id": "gc:5691",
+   "title": "Family Trivia Night",
+   "start": "2027-01-22T18:00:00-07:00",
+   "end": "2027-01-22T21:00:00-07:00",
+   "allDay": false,
+   "neighborhood": "renfrew",
+   "category": "social",
+   "description": "Family trivia night at the Renfrew CA.",
+   "source": {
+    "kind": "community-site",
+    "name": "Renfrew Community Association (getcommunal)",
+    "url": "https://renfrew.getcommunal.com/parent_programs"
+   },
+   "firstSeen": "2026-11-29T08:00:00-07:00",
+   "status": "upcoming",
+   "venue": {
+    "name": "Renfrew Community Association",
+    "address": "811 Radford Rd NE"
+   },
+   "timezone": "America/Edmonton",
+   "lastSeen": "2026-11-29T07:30:17-07:00"
   },
   {
    "id": "web:renfrew-jellybean-0129",

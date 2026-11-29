@@ -293,6 +293,28 @@
    "name": "Bridgeland Riverside Community Center"
   }
  },
+ "fb:brcacalgary:sewschool-stitch-1121": {
+  "allDay": true,
+  "category": "class",
+  "description": "Machine-sewing session 2 of 3 (Nov 14, 21 & 28), ages 9-12, at the community centre. Registration at sewschoolcalgary.com.",
+  "firstSeen": "2026-10-07T08:20:00-06:00",
+  "id": "fb:brcacalgary:sewschool-stitch-1121",
+  "lastSeen": "2026-10-07T08:30:00-06:00",
+  "neighborhood": "bridgeland",
+  "source": {
+   "kind": "facebook-page",
+   "name": "BRCA (Bridgeland-Riverside Community Association)",
+   "url": "https://www.facebook.com/BRCACalgary/"
+  },
+  "start": "2026-11-21T00:00:00-07:00",
+  "status": "upcoming",
+  "timezone": "America/Edmonton",
+  "title": "Sew School: Stitch (machine sewing, ages 9-12)",
+  "venue": {
+   "address": "917 Centre Ave NE",
+   "name": "Bridgeland Riverside Community Center"
+  }
+ },
  "fb:brcacalgary:tripleb-yoga-1111": {
   "allDay": false,
   "category": "class",
