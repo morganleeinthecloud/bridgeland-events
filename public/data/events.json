@@ -1,14 +1,14 @@
 {
  "version": 1,
- "generatedAt": "2026-11-29T07:30:17-07:00",
- "scannedAt": "2026-11-29T07:30:17-07:00",
+ "generatedAt": "2026-11-29T08:30:17-07:00",
+ "scannedAt": "2026-11-29T08:30:17-07:00",
  "window": {
   "from": "2026-11-22",
   "to": "2027-01-29"
  },
  "counts": {
   "total": 50,
-  "new": 3
+  "new": 0
  },
  "events": [
   {
@@ -565,7 +565,7 @@
    "firstSeen": "2026-11-26T07:03:05-07:00",
    "status": "upcoming",
    "timezone": "America/Edmonton",
-   "lastSeen": "2026-11-29T07:30:17-07:00",
+   "lastSeen": "2026-11-29T08:30:17-07:00",
    "end": "2026-12-01T19:45:00-07:00"
   },
   {
@@ -593,7 +593,7 @@
    "firstSeen": "2026-10-19T08:02:29-06:00",
    "status": "upcoming",
    "timezone": "America/Edmonton",
-   "lastSeen": "2026-11-29T07:30:17-07:00"
+   "lastSeen": "2026-11-29T08:30:17-07:00"
   },
   {
    "id": "fb:brcacalgary:seniors-qigong-1202",
@@ -698,7 +698,7 @@
     "seriesId": "renfrew-tiny-tots"
    },
    "firstSeen": "2026-11-16T07:02:31-07:00",
-   "lastSeen": "2026-11-29T07:30:17-07:00",
+   "lastSeen": "2026-11-29T08:30:17-07:00",
    "status": "upcoming"
   },
   {
@@ -717,7 +717,7 @@
    },
    "description": "Friday pub night in the Renfrew Social Room; members and guests.",
    "firstSeen": "2026-10-16T08:15:00-06:00",
-   "lastSeen": "2026-11-29T07:30:17-07:00",
+   "lastSeen": "2026-11-29T08:30:17-07:00",
    "status": "upcoming",
    "venue": {
     "name": "Renfrew Community Association",
@@ -902,7 +902,7 @@
    },
    "description": "Friday pub night in the Renfrew Social Room; members and guests.",
    "firstSeen": "2026-10-16T08:15:00-06:00",
-   "lastSeen": "2026-11-29T07:30:17-07:00",
+   "lastSeen": "2026-11-29T08:30:17-07:00",
    "status": "upcoming",
    "venue": {
     "name": "Renfrew Community Association",
@@ -938,7 +938,7 @@
    "firstSeen": "2026-10-19T08:02:29-06:00",
    "status": "upcoming",
    "timezone": "America/Edmonton",
-   "lastSeen": "2026-11-29T07:30:17-07:00"
+   "lastSeen": "2026-11-29T08:30:17-07:00"
   },
   {
    "id": "fb:brcacalgary:seniors-qigong-1216",
@@ -1012,7 +1012,7 @@
    },
    "description": "Christmas-sweater pub night in the Renfrew Social Room.",
    "firstSeen": "2026-10-16T08:15:00-06:00",
-   "lastSeen": "2026-11-29T07:30:17-07:00",
+   "lastSeen": "2026-11-29T08:30:17-07:00",
    "status": "upcoming",
    "venue": {
     "name": "Renfrew Community Association",
@@ -1213,7 +1213,7 @@
     "address": "811 Radford Rd NE"
    },
    "firstSeen": "2026-11-21T07:05:00-07:00",
-   "lastSeen": "2026-11-29T07:30:17-07:00",
+   "lastSeen": "2026-11-29T08:30:17-07:00",
    "status": "upcoming"
   },
   {
