@@ -633,6 +633,29 @@
    "name": "Renfrew Community Association \u2014 West Hall"
   }
  },
+ "web:brca-mosaic-1122": {
+  "allDay": false,
+  "category": "social",
+  "description": "Mosaic art unveiling plus holiday card making, open to everyone.",
+  "end": "2026-11-22T16:00:00-07:00",
+  "firstSeen": "2026-10-24T08:05:00-06:00",
+  "id": "web:brca-mosaic-1122",
+  "lastSeen": "2026-10-24T08:30:06-06:00",
+  "neighborhood": "bridgeland",
+  "source": {
+   "kind": "community-site",
+   "name": "Bridgeland-Riverside CA",
+   "url": "https://brcacalgary.org/"
+  },
+  "start": "2026-11-22T14:00:00-07:00",
+  "status": "upcoming",
+  "timezone": "America/Edmonton",
+  "title": "Seniors Mosaic Art Unveiling & Holiday Card Making",
+  "venue": {
+   "address": "917 Centre Ave NE, Calgary",
+   "name": "BRCA Hall"
+  }
+ },
  "web:brca-seniorgames-1104": {
   "allDay": false,
   "category": "social",
