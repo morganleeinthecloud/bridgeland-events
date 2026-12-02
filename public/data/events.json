@@ -1,97 +1,16 @@
 {
  "version": 1,
- "generatedAt": "2026-12-01T07:30:18-07:00",
- "scannedAt": "2026-12-01T07:30:18-07:00",
+ "generatedAt": "2026-12-02T07:30:18-07:00",
+ "scannedAt": "2026-12-02T07:30:18-07:00",
  "window": {
-  "from": "2026-11-24",
+  "from": "2026-11-25",
   "to": "2027-01-29"
  },
  "counts": {
-  "total": 48,
+  "total": 45,
   "new": 0
  },
  "events": [
-  {
-   "id": "fb:brcacalgary:seniors-strengthbegin-1124",
-   "title": "Beginner Strength Training with Kim (55+ class)",
-   "start": "2026-11-24T14:30:00-07:00",
-   "end": "2026-11-24T15:30:00-07:00",
-   "allDay": false,
-   "neighborhood": "bridgeland",
-   "category": "class",
-   "venue": {
-    "name": "BRCA Hall (downstairs)",
-    "address": "917 Centre Ave NE"
-   },
-   "cost": "$90 for the series",
-   "description": "Beginner strength training for seniors, Tuesdays 2:30-3:30pm, Nov 3 to Dec 8; register at brcacalgary.org.",
-   "source": {
-    "kind": "facebook-page",
-    "name": "Bridgeland-Riverside Community Association",
-    "url": "https://www.facebook.com/BRCACalgary/"
-   },
-   "recurrence": {
-    "label": "Tuesdays, Nov 3 - Dec 8",
-    "seriesId": "brca-seniors-exercise"
-   },
-   "firstSeen": "2026-11-03T08:02:53-06:00",
-   "status": "upcoming",
-   "timezone": "America/Edmonton",
-   "lastSeen": "2026-11-03T07:30:09-07:00"
-  },
-  {
-   "id": "web:brca-walkgroup-1124",
-   "title": "Bridgeland Walking Group",
-   "start": "2026-11-24T18:45:00-07:00",
-   "allDay": false,
-   "neighborhood": "bridgeland",
-   "category": "outdoors",
-   "venue": {
-    "name": "BRCA Hall",
-    "address": "917 Centre Ave NE, Calgary"
-   },
-   "description": "Weekly Tuesday evening neighbourhood walk.",
-   "source": {
-    "kind": "community-site",
-    "name": "Bridgeland-Riverside CA",
-    "url": "https://brcacalgary.org/"
-   },
-   "recurrence": {
-    "label": "every Tuesday",
-    "seriesId": "bridgeland-walking-group"
-   },
-   "firstSeen": "2026-10-24T08:05:00-06:00",
-   "status": "upcoming",
-   "timezone": "America/Edmonton",
-   "lastSeen": "2026-11-23T07:30:15-07:00"
-  },
-  {
-   "id": "cal:8ia604ql",
-   "title": "RCA Board Meeting",
-   "start": "2026-11-24T19:00:00-07:00",
-   "end": "2026-11-24T21:00:00-07:00",
-   "allDay": false,
-   "timezone": "America/Edmonton",
-   "neighborhood": "renfrew",
-   "category": "civic",
-   "source": {
-    "kind": "calendar",
-    "name": "RCA Google Calendar",
-    "url": "https://www.renfrewyyc.ca/calendar"
-   },
-   "firstSeen": "2026-10-17T08:04:17-06:00",
-   "lastSeen": "2026-10-17T08:30:03-06:00",
-   "status": "upcoming",
-   "venue": {
-    "name": "Renfrew Community Association",
-    "address": "811 Radford Rd NE"
-   },
-   "description": "Monthly RCA board meeting, open to the public.",
-   "recurrence": {
-    "label": "last Tuesday monthly",
-    "seriesId": "rca-board-meeting"
-   }
-  },
   {
    "id": "web:brca-mustardseed-1125",
    "title": "Mustard Seed warm clothing & essentials collection",
@@ -526,13 +445,13 @@
    "neighborhood": "bridgeland",
    "category": "social",
    "venue": {
-    "name": "BRCA Hall",
+    "name": "BRCA Hall (upstairs Lantern room)",
     "address": "917 Centre Ave NE"
    },
-   "description": "Drop-in games for seniors, BRCA Hall upstairs.",
+   "description": "Drop-in games afternoon for seniors.",
    "source": {
     "kind": "community-site",
-    "name": "BRCA",
+    "name": "Bridgeland-Riverside CA",
     "url": "https://brcacalgary.org/"
    },
    "recurrence": {
@@ -542,7 +461,7 @@
    "firstSeen": "2026-10-19T08:02:29-06:00",
    "status": "upcoming",
    "timezone": "America/Edmonton",
-   "lastSeen": "2026-11-29T09:30:18-07:00"
+   "lastSeen": "2026-12-02T07:30:18-07:00"
   },
   {
    "id": "fb:brcacalgary:seniors-qigong-1202",
@@ -612,16 +531,16 @@
     "name": "BRCA Hall",
     "address": "917 Centre Ave NE"
    },
-   "description": "Seniors holiday party; register by emailing programs@brcacalgary.org.",
+   "description": "Holiday party for seniors; register by email to programs@brcacalgary.org.",
    "source": {
     "kind": "community-site",
-    "name": "BRCA",
+    "name": "Bridgeland-Riverside CA",
     "url": "https://brcacalgary.org/"
    },
    "firstSeen": "2026-10-24T08:05:00-06:00",
    "status": "upcoming",
    "timezone": "America/Edmonton",
-   "lastSeen": "2026-11-29T07:30:17-07:00"
+   "lastSeen": "2026-12-02T07:30:18-07:00"
   },
   {
    "id": "gc:5567",
@@ -634,10 +553,10 @@
    "category": "family",
    "source": {
     "kind": "community-site",
-    "name": "Renfrew Community Association (getcommunal)",
+    "name": "Renfrew CA (getcommunal)",
     "url": "https://renfrew.getcommunal.com/parent_programs"
    },
-   "description": "Parented playgroup for toddlers at Renfrew West Hall.",
+   "description": "Drop-in playgroup for toddlers and caregivers.",
    "venue": {
     "name": "Renfrew Community Association - West Hall (Lower)",
     "address": "811 Radford Rd NE"
@@ -647,7 +566,7 @@
     "seriesId": "renfrew-tiny-tots"
    },
    "firstSeen": "2026-11-16T07:02:31-07:00",
-   "lastSeen": "2026-11-29T09:30:18-07:00",
+   "lastSeen": "2026-12-02T07:30:18-07:00",
    "status": "upcoming"
   },
   {
@@ -658,22 +577,22 @@
    "allDay": false,
    "timezone": "America/Edmonton",
    "neighborhood": "renfrew",
-   "category": "social",
+   "category": "food-drink",
    "source": {
     "kind": "community-site",
-    "name": "Renfrew Community Association (getcommunal)",
+    "name": "Renfrew CA (getcommunal)",
     "url": "https://renfrew.getcommunal.com/parent_programs"
    },
-   "description": "Friday pub night in the Renfrew Social Room; members and guests.",
+   "description": "Volunteer-run neighbourhood pub in the community centre basement; members and guests.",
    "firstSeen": "2026-10-16T08:15:00-06:00",
-   "lastSeen": "2026-11-29T09:30:18-07:00",
+   "lastSeen": "2026-12-02T07:30:18-07:00",
    "status": "upcoming",
    "venue": {
-    "name": "Renfrew Community Association",
+    "name": "Renfrew Social Room",
     "address": "811 Radford Rd NE"
    },
    "recurrence": {
-    "label": "every Friday",
+    "label": "Fridays",
     "seriesId": "renfrew-pub-night"
    }
   },
@@ -689,16 +608,16 @@
     "name": "BRCA Hall",
     "address": "917 Centre Ave NE"
    },
-   "description": "Holiday edition of the Bridgeland Riverside Farmers Market.",
+   "description": "Indoor holiday edition of the farmers market with local vendors.",
    "source": {
     "kind": "community-site",
-    "name": "BRCA",
+    "name": "Bridgeland-Riverside CA",
     "url": "https://brcacalgary.org/"
    },
    "firstSeen": "2026-10-19T08:02:29-06:00",
    "status": "upcoming",
    "timezone": "America/Edmonton",
-   "lastSeen": "2026-11-29T07:30:17-07:00"
+   "lastSeen": "2026-12-02T07:30:18-07:00"
   },
   {
    "id": "fb:brcacalgary:seniors-yoga-1207",
@@ -843,22 +762,22 @@
    "allDay": false,
    "timezone": "America/Edmonton",
    "neighborhood": "renfrew",
-   "category": "social",
+   "category": "food-drink",
    "source": {
     "kind": "community-site",
-    "name": "Renfrew Community Association (getcommunal)",
+    "name": "Renfrew CA (getcommunal)",
     "url": "https://renfrew.getcommunal.com/parent_programs"
    },
-   "description": "Friday pub night in the Renfrew Social Room; members and guests.",
+   "description": "Volunteer-run neighbourhood pub in the community centre basement; members and guests.",
    "firstSeen": "2026-10-16T08:15:00-06:00",
-   "lastSeen": "2026-11-29T09:30:18-07:00",
+   "lastSeen": "2026-12-02T07:30:18-07:00",
    "status": "upcoming",
    "venue": {
-    "name": "Renfrew Community Association",
+    "name": "Renfrew Social Room",
     "address": "811 Radford Rd NE"
    },
    "recurrence": {
-    "label": "every Friday",
+    "label": "Fridays",
     "seriesId": "renfrew-pub-night"
    }
   },
@@ -871,13 +790,13 @@
    "neighborhood": "bridgeland",
    "category": "social",
    "venue": {
-    "name": "BRCA Hall",
+    "name": "BRCA Hall (upstairs Lantern room)",
     "address": "917 Centre Ave NE"
    },
-   "description": "Drop-in games for seniors, BRCA Hall upstairs.",
+   "description": "Drop-in games afternoon for seniors.",
    "source": {
     "kind": "community-site",
-    "name": "BRCA",
+    "name": "Bridgeland-Riverside CA",
     "url": "https://brcacalgary.org/"
    },
    "recurrence": {
@@ -887,7 +806,7 @@
    "firstSeen": "2026-10-19T08:02:29-06:00",
    "status": "upcoming",
    "timezone": "America/Edmonton",
-   "lastSeen": "2026-11-29T09:30:18-07:00"
+   "lastSeen": "2026-12-02T07:30:18-07:00"
   },
   {
    "id": "fb:brcacalgary:seniors-qigong-1216",

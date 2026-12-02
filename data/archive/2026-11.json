@@ -25,6 +25,33 @@
    "name": "Renfrew Community Association"
   }
  },
+ "cal:8ia604ql": {
+  "allDay": false,
+  "category": "civic",
+  "description": "Monthly RCA board meeting, open to the public.",
+  "end": "2026-11-24T21:00:00-07:00",
+  "firstSeen": "2026-10-17T08:04:17-06:00",
+  "id": "cal:8ia604ql",
+  "lastSeen": "2026-10-17T08:30:03-06:00",
+  "neighborhood": "renfrew",
+  "recurrence": {
+   "label": "last Tuesday monthly",
+   "seriesId": "rca-board-meeting"
+  },
+  "source": {
+   "kind": "calendar",
+   "name": "RCA Google Calendar",
+   "url": "https://www.renfrewyyc.ca/calendar"
+  },
+  "start": "2026-11-24T19:00:00-07:00",
+  "status": "upcoming",
+  "timezone": "America/Edmonton",
+  "title": "RCA Board Meeting",
+  "venue": {
+   "address": "811 Radford Rd NE",
+   "name": "Renfrew Community Association"
+  }
+ },
  "fb:6347923513:holidaymarket-1114": {
   "allDay": true,
   "category": "market",
@@ -179,6 +206,34 @@
    "url": "https://www.facebook.com/BRCACalgary/"
   },
   "start": "2026-11-17T14:30:00-07:00",
+  "status": "upcoming",
+  "timezone": "America/Edmonton",
+  "title": "Beginner Strength Training with Kim (55+ class)",
+  "venue": {
+   "address": "917 Centre Ave NE",
+   "name": "BRCA Hall (downstairs)"
+  }
+ },
+ "fb:brcacalgary:seniors-strengthbegin-1124": {
+  "allDay": false,
+  "category": "class",
+  "cost": "$90 for the series",
+  "description": "Beginner strength training for seniors, Tuesdays 2:30-3:30pm, Nov 3 to Dec 8; register at brcacalgary.org.",
+  "end": "2026-11-24T15:30:00-07:00",
+  "firstSeen": "2026-11-03T08:02:53-06:00",
+  "id": "fb:brcacalgary:seniors-strengthbegin-1124",
+  "lastSeen": "2026-11-03T07:30:09-07:00",
+  "neighborhood": "bridgeland",
+  "recurrence": {
+   "label": "Tuesdays, Nov 3 - Dec 8",
+   "seriesId": "brca-seniors-exercise"
+  },
+  "source": {
+   "kind": "facebook-page",
+   "name": "Bridgeland-Riverside Community Association",
+   "url": "https://www.facebook.com/BRCACalgary/"
+  },
+  "start": "2026-11-24T14:30:00-07:00",
   "status": "upcoming",
   "timezone": "America/Edmonton",
   "title": "Beginner Strength Training with Kim (55+ class)",
@@ -809,6 +864,32 @@
    "url": "https://brcacalgary.org/"
   },
   "start": "2026-11-17T18:30:00-07:00",
+  "status": "upcoming",
+  "timezone": "America/Edmonton",
+  "title": "Bridgeland Walking Group",
+  "venue": {
+   "address": "917 Centre Ave NE, Calgary",
+   "name": "BRCA Hall"
+  }
+ },
+ "web:brca-walkgroup-1124": {
+  "allDay": false,
+  "category": "outdoors",
+  "description": "Weekly Tuesday evening neighbourhood walk.",
+  "firstSeen": "2026-10-24T08:05:00-06:00",
+  "id": "web:brca-walkgroup-1124",
+  "lastSeen": "2026-11-23T07:30:15-07:00",
+  "neighborhood": "bridgeland",
+  "recurrence": {
+   "label": "every Tuesday",
+   "seriesId": "bridgeland-walking-group"
+  },
+  "source": {
+   "kind": "community-site",
+   "name": "Bridgeland-Riverside CA",
+   "url": "https://brcacalgary.org/"
+  },
+  "start": "2026-11-24T18:45:00-07:00",
   "status": "upcoming",
   "timezone": "America/Edmonton",
   "title": "Bridgeland Walking Group",
