@@ -1,7 +1,7 @@
 {
  "version": 1,
- "generatedAt": "2026-12-02T08:30:18-07:00",
- "scannedAt": "2026-12-02T08:30:18-07:00",
+ "generatedAt": "2026-12-02T09:30:18-07:00",
+ "scannedAt": "2026-12-02T09:30:18-07:00",
  "window": {
   "from": "2026-11-25",
   "to": "2027-01-29"
@@ -461,7 +461,7 @@
    "firstSeen": "2026-10-19T08:02:29-06:00",
    "status": "upcoming",
    "timezone": "America/Edmonton",
-   "lastSeen": "2026-12-02T08:30:18-07:00"
+   "lastSeen": "2026-12-02T09:30:18-07:00"
   },
   {
    "id": "fb:brcacalgary:seniors-qigong-1202",
@@ -566,7 +566,7 @@
     "seriesId": "renfrew-tiny-tots"
    },
    "firstSeen": "2026-11-16T07:02:31-07:00",
-   "lastSeen": "2026-12-02T08:30:18-07:00",
+   "lastSeen": "2026-12-02T09:30:18-07:00",
    "status": "upcoming"
   },
   {
@@ -806,7 +806,7 @@
    "firstSeen": "2026-10-19T08:02:29-06:00",
    "status": "upcoming",
    "timezone": "America/Edmonton",
-   "lastSeen": "2026-12-02T08:30:18-07:00"
+   "lastSeen": "2026-12-02T09:30:18-07:00"
   },
   {
    "id": "fb:brcacalgary:seniors-qigong-1216",
