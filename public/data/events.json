@@ -1,168 +1,16 @@
 {
  "version": 1,
- "generatedAt": "2026-12-02T09:30:18-07:00",
- "scannedAt": "2026-12-02T09:30:18-07:00",
+ "generatedAt": "2026-12-03T07:30:19-07:00",
+ "scannedAt": "2026-12-03T07:30:19-07:00",
  "window": {
-  "from": "2026-11-25",
+  "from": "2026-11-27",
   "to": "2027-01-29"
  },
  "counts": {
-  "total": 45,
-  "new": 0
+  "total": 40,
+  "new": 1
  },
  "events": [
-  {
-   "id": "web:brca-mustardseed-1125",
-   "title": "Mustard Seed warm clothing & essentials collection",
-   "start": "2026-11-25T10:00:00-07:00",
-   "end": "2026-12-11T16:00:00-07:00",
-   "allDay": true,
-   "neighborhood": "bridgeland",
-   "category": "civic",
-   "venue": {
-    "name": "Bridgeland-Riverside Community Association Hall",
-    "address": "917 Centre Ave NE"
-   },
-   "description": "Drop off warm clothing and essential items for the Mustard Seed at the BRCA hall south door, weekdays 10am-4pm, through Dec 11.",
-   "source": {
-    "kind": "community-site",
-    "name": "BRCA",
-    "url": "https://brcacalgary.org/"
-   },
-   "firstSeen": "2026-11-27T08:10:00-07:00",
-   "status": "upcoming",
-   "timezone": "America/Edmonton",
-   "lastSeen": "2026-11-27T07:30:17-07:00"
-  },
-  {
-   "id": "fb:brcacalgary:seniors-qigong-1125",
-   "title": "Qigong with Kim (55+ class)",
-   "start": "2026-11-25T14:30:00-07:00",
-   "end": "2026-11-25T15:30:00-07:00",
-   "allDay": false,
-   "neighborhood": "bridgeland",
-   "category": "class",
-   "venue": {
-    "name": "BRCA Hall (downstairs)",
-    "address": "917 Centre Ave NE"
-   },
-   "cost": "$90 for the series",
-   "description": "Qigong class for seniors, Wednesdays 2:30-3:30pm, Nov 4 to Dec 16 (no class Nov 11); register at brcacalgary.org.",
-   "source": {
-    "kind": "facebook-page",
-    "name": "Bridgeland-Riverside Community Association",
-    "url": "https://www.facebook.com/BRCACalgary/"
-   },
-   "recurrence": {
-    "label": "Wednesdays, Nov 4 - Dec 16",
-    "seriesId": "brca-seniors-exercise"
-   },
-   "firstSeen": "2026-11-03T08:02:53-06:00",
-   "status": "upcoming",
-   "timezone": "America/Edmonton",
-   "lastSeen": "2026-11-03T07:30:09-07:00"
-  },
-  {
-   "id": "fb:6347923513:10166134922203514",
-   "title": "Merry Mail Mingle (adults-only card making)",
-   "start": "2026-11-25T17:00:00-07:00",
-   "end": "2026-11-25T20:00:00-07:00",
-   "allDay": false,
-   "neighborhood": "bridgeland",
-   "category": "social",
-   "venue": {
-    "name": "Cherry Tree Lane Toys",
-    "address": "905 1 Ave NE, Calgary"
-   },
-   "cost": "Free, RSVP required",
-   "description": "Adults-only evening making holiday cards for Calgary seniors, at the Bridgeland Community Hub; free with RSVP for food. Flyer in the Nov 23 group post lists 5-8pm.",
-   "source": {
-    "kind": "facebook-group",
-    "name": "Bridgeland/Riverside",
-    "url": "https://www.facebook.com/groups/6347923513/posts/10166134922203514/"
-   },
-   "firstSeen": "2026-11-18T07:05:00-07:00",
-   "status": "upcoming",
-   "timezone": "America/Edmonton",
-   "lastSeen": "2026-11-24T07:30:16-07:00"
-  },
-  {
-   "id": "gc:5035",
-   "title": "Makers Mingle: Holiday Card Making",
-   "start": "2026-11-25T18:00:00-07:00",
-   "end": "2026-11-25T21:00:00-07:00",
-   "allDay": false,
-   "timezone": "America/Edmonton",
-   "neighborhood": "renfrew",
-   "category": "class",
-   "source": {
-    "kind": "community-site",
-    "name": "Renfrew CA \u00b7 getcommunal",
-    "url": "https://renfrew.getcommunal.com/parent_programs"
-   },
-   "description": "Festive evening of holiday card making - all supplies provided, no crafting experience needed. The pub is open throughout.",
-   "firstSeen": "2026-10-16T08:15:00-06:00",
-   "lastSeen": "2026-10-16T08:30:03-06:00",
-   "status": "upcoming",
-   "venue": {
-    "name": "Renfrew Community Association"
-   }
-  },
-  {
-   "id": "web:brca-dogos-1125",
-   "title": "D.O.G.O.S. Community Walk",
-   "start": "2026-11-25T19:00:00-07:00",
-   "end": "2026-11-25T20:00:00-07:00",
-   "allDay": false,
-   "neighborhood": "bridgeland",
-   "category": "outdoors",
-   "venue": {
-    "name": "BRCA Hall",
-    "address": "917 Centre Ave NE"
-   },
-   "description": "Monthly Dogs & Owners Going Out for Safety walk, meeting at the BRCA Hall.",
-   "source": {
-    "kind": "community-site",
-    "name": "Bridgeland-Riverside Community Association",
-    "url": "https://brcacalgary.org/connect/events-activities/"
-   },
-   "recurrence": {
-    "label": "monthly",
-    "seriesId": "brca-dogos"
-   },
-   "firstSeen": "2026-09-24T09:00:00-06:00",
-   "status": "upcoming",
-   "timezone": "America/Edmonton",
-   "lastSeen": "2026-09-24T08:30:49-06:00"
-  },
-  {
-   "id": "fb:brcacalgary:tripleb-yoga-1125",
-   "title": "Triple B Yoga: Gentle Yoga (Erin)",
-   "start": "2026-11-25T19:30:00-07:00",
-   "end": "2026-11-25T20:30:00-07:00",
-   "allDay": false,
-   "neighborhood": "bridgeland",
-   "category": "class",
-   "venue": {
-    "name": "BRCA Hall, Lantern Room",
-    "address": "917 Centre Ave NE"
-   },
-   "cost": "$20 drop-in / $18 per class with a package",
-   "description": "Gentle yoga with Erin, curvy yoga instructor; bring your mat and any props. Call or text 403-608-4564 to register.",
-   "source": {
-    "kind": "facebook-page",
-    "name": "Bridgeland-Riverside Community Association",
-    "url": "https://www.facebook.com/BRCACalgary/"
-   },
-   "recurrence": {
-    "label": "Wednesdays, 7:30pm",
-    "seriesId": "brca-tripleb-yoga"
-   },
-   "firstSeen": "2026-11-10T07:02:56-07:00",
-   "lastSeen": "2026-11-10T07:30:11-07:00",
-   "status": "upcoming",
-   "timezone": "America/Edmonton"
-  },
   {
    "id": "gc:5566",
    "title": "Tiny Tots Co-op Playgroup",
@@ -595,6 +443,25 @@
     "label": "Fridays",
     "seriesId": "renfrew-pub-night"
    }
+  },
+  {
+   "id": "cal:0dpnaegb",
+   "title": "Bricks and Brews Lego Fun",
+   "start": "2026-12-04T18:00:00-07:00",
+   "end": "2026-12-04T20:00:00-07:00",
+   "allDay": false,
+   "neighborhood": "renfrew",
+   "category": "family",
+   "description": "Lego building evening listed on the Renfrew Community Association calendar.",
+   "source": {
+    "kind": "community-site",
+    "name": "Renfrew Community Association calendar",
+    "url": "https://www.renfrewyyc.ca/events"
+   },
+   "firstSeen": "2026-12-03T07:02:51-07:00",
+   "status": "upcoming",
+   "timezone": "America/Edmonton",
+   "lastSeen": "2026-12-03T07:30:19-07:00"
   },
   {
    "id": "web:brca-holidaymarket-1206",

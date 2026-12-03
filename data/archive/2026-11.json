@@ -52,6 +52,30 @@
    "name": "Renfrew Community Association"
   }
  },
+ "fb:6347923513:10166134922203514": {
+  "allDay": false,
+  "category": "social",
+  "cost": "Free, RSVP required",
+  "description": "Adults-only evening making holiday cards for Calgary seniors, at the Bridgeland Community Hub; free with RSVP for food. Flyer in the Nov 23 group post lists 5-8pm.",
+  "end": "2026-11-25T20:00:00-07:00",
+  "firstSeen": "2026-11-18T07:05:00-07:00",
+  "id": "fb:6347923513:10166134922203514",
+  "lastSeen": "2026-11-24T07:30:16-07:00",
+  "neighborhood": "bridgeland",
+  "source": {
+   "kind": "facebook-group",
+   "name": "Bridgeland/Riverside",
+   "url": "https://www.facebook.com/groups/6347923513/posts/10166134922203514/"
+  },
+  "start": "2026-11-25T17:00:00-07:00",
+  "status": "upcoming",
+  "timezone": "America/Edmonton",
+  "title": "Merry Mail Mingle (adults-only card making)",
+  "venue": {
+   "address": "905 1 Ave NE, Calgary",
+   "name": "Cherry Tree Lane Toys"
+  }
+ },
  "fb:6347923513:holidaymarket-1114": {
   "allDay": true,
   "category": "market",
@@ -122,6 +146,34 @@
    "url": "https://www.facebook.com/BRCACalgary/"
   },
   "start": "2026-11-18T14:30:00-07:00",
+  "status": "upcoming",
+  "timezone": "America/Edmonton",
+  "title": "Qigong with Kim (55+ class)",
+  "venue": {
+   "address": "917 Centre Ave NE",
+   "name": "BRCA Hall (downstairs)"
+  }
+ },
+ "fb:brcacalgary:seniors-qigong-1125": {
+  "allDay": false,
+  "category": "class",
+  "cost": "$90 for the series",
+  "description": "Qigong class for seniors, Wednesdays 2:30-3:30pm, Nov 4 to Dec 16 (no class Nov 11); register at brcacalgary.org.",
+  "end": "2026-11-25T15:30:00-07:00",
+  "firstSeen": "2026-11-03T08:02:53-06:00",
+  "id": "fb:brcacalgary:seniors-qigong-1125",
+  "lastSeen": "2026-11-03T07:30:09-07:00",
+  "neighborhood": "bridgeland",
+  "recurrence": {
+   "label": "Wednesdays, Nov 4 - Dec 16",
+   "seriesId": "brca-seniors-exercise"
+  },
+  "source": {
+   "kind": "facebook-page",
+   "name": "Bridgeland-Riverside Community Association",
+   "url": "https://www.facebook.com/BRCACalgary/"
+  },
+  "start": "2026-11-25T14:30:00-07:00",
   "status": "upcoming",
   "timezone": "America/Edmonton",
   "title": "Qigong with Kim (55+ class)",
@@ -454,6 +506,34 @@
    "name": "BRCA Hall, Lantern Room"
   }
  },
+ "fb:brcacalgary:tripleb-yoga-1125": {
+  "allDay": false,
+  "category": "class",
+  "cost": "$20 drop-in / $18 per class with a package",
+  "description": "Gentle yoga with Erin, curvy yoga instructor; bring your mat and any props. Call or text 403-608-4564 to register.",
+  "end": "2026-11-25T20:30:00-07:00",
+  "firstSeen": "2026-11-10T07:02:56-07:00",
+  "id": "fb:brcacalgary:tripleb-yoga-1125",
+  "lastSeen": "2026-11-10T07:30:11-07:00",
+  "neighborhood": "bridgeland",
+  "recurrence": {
+   "label": "Wednesdays, 7:30pm",
+   "seriesId": "brca-tripleb-yoga"
+  },
+  "source": {
+   "kind": "facebook-page",
+   "name": "Bridgeland-Riverside Community Association",
+   "url": "https://www.facebook.com/BRCACalgary/"
+  },
+  "start": "2026-11-25T19:30:00-07:00",
+  "status": "upcoming",
+  "timezone": "America/Edmonton",
+  "title": "Triple B Yoga: Gentle Yoga (Erin)",
+  "venue": {
+   "address": "917 Centre Ave NE",
+   "name": "BRCA Hall, Lantern Room"
+  }
+ },
  "fb:renfrewca:mamas-night-out-1113": {
   "allDay": false,
   "category": "social",
@@ -689,6 +769,28 @@
    "name": "Renfrew Community Association"
   }
  },
+ "gc:5035": {
+  "allDay": false,
+  "category": "class",
+  "description": "Festive evening of holiday card making - all supplies provided, no crafting experience needed. The pub is open throughout.",
+  "end": "2026-11-25T21:00:00-07:00",
+  "firstSeen": "2026-10-16T08:15:00-06:00",
+  "id": "gc:5035",
+  "lastSeen": "2026-10-16T08:30:03-06:00",
+  "neighborhood": "renfrew",
+  "source": {
+   "kind": "community-site",
+   "name": "Renfrew CA \u00b7 getcommunal",
+   "url": "https://renfrew.getcommunal.com/parent_programs"
+  },
+  "start": "2026-11-25T18:00:00-07:00",
+  "status": "upcoming",
+  "timezone": "America/Edmonton",
+  "title": "Makers Mingle: Holiday Card Making",
+  "venue": {
+   "name": "Renfrew Community Association"
+  }
+ },
  "gc:726": {
   "allDay": false,
   "category": "family",
@@ -716,6 +818,33 @@
    "name": "Renfrew Community Association \u2014 West Hall"
   }
  },
+ "web:brca-dogos-1125": {
+  "allDay": false,
+  "category": "outdoors",
+  "description": "Monthly Dogs & Owners Going Out for Safety walk, meeting at the BRCA Hall.",
+  "end": "2026-11-25T20:00:00-07:00",
+  "firstSeen": "2026-09-24T09:00:00-06:00",
+  "id": "web:brca-dogos-1125",
+  "lastSeen": "2026-09-24T08:30:49-06:00",
+  "neighborhood": "bridgeland",
+  "recurrence": {
+   "label": "monthly",
+   "seriesId": "brca-dogos"
+  },
+  "source": {
+   "kind": "community-site",
+   "name": "Bridgeland-Riverside Community Association",
+   "url": "https://brcacalgary.org/connect/events-activities/"
+  },
+  "start": "2026-11-25T19:00:00-07:00",
+  "status": "upcoming",
+  "timezone": "America/Edmonton",
+  "title": "D.O.G.O.S. Community Walk",
+  "venue": {
+   "address": "917 Centre Ave NE",
+   "name": "BRCA Hall"
+  }
+ },
  "web:brca-mosaic-1122": {
   "allDay": false,
   "category": "social",
@@ -737,6 +866,29 @@
   "venue": {
    "address": "917 Centre Ave NE, Calgary",
    "name": "BRCA Hall"
+  }
+ },
+ "web:brca-mustardseed-1125": {
+  "allDay": true,
+  "category": "civic",
+  "description": "Drop off warm clothing and essential items for the Mustard Seed at the BRCA hall south door, weekdays 10am-4pm, through Dec 11.",
+  "end": "2026-12-11T16:00:00-07:00",
+  "firstSeen": "2026-11-27T08:10:00-07:00",
+  "id": "web:brca-mustardseed-1125",
+  "lastSeen": "2026-11-27T07:30:17-07:00",
+  "neighborhood": "bridgeland",
+  "source": {
+   "kind": "community-site",
+   "name": "BRCA",
+   "url": "https://brcacalgary.org/"
+  },
+  "start": "2026-11-25T10:00:00-07:00",
+  "status": "upcoming",
+  "timezone": "America/Edmonton",
+  "title": "Mustard Seed warm clothing & essentials collection",
+  "venue": {
+   "address": "917 Centre Ave NE",
+   "name": "Bridgeland-Riverside Community Association Hall"
   }
  },
  "web:brca-seniorgames-1104": {
