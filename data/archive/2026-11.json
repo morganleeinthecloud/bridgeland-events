@@ -679,7 +679,7 @@
   "end": "2026-11-27T22:00:00-07:00",
   "firstSeen": "2026-10-16T08:15:00-06:00",
   "id": "gc:4362",
-  "lastSeen": "2026-12-05T08:30:19-07:00",
+  "lastSeen": "2026-12-05T09:30:19-07:00",
   "neighborhood": "renfrew",
   "recurrence": {
    "label": "every Friday",
@@ -803,7 +803,7 @@
   "end": "2026-11-27T21:00:00-07:00",
   "firstSeen": "2026-10-16T08:15:00-06:00",
   "id": "gc:5018",
-  "lastSeen": "2026-12-05T08:30:19-07:00",
+  "lastSeen": "2026-12-05T09:30:19-07:00",
   "neighborhood": "renfrew",
   "source": {
    "kind": "community-site",
@@ -847,7 +847,7 @@
   "end": "2026-11-27T12:30:00-07:00",
   "firstSeen": "2026-11-16T07:02:31-07:00",
   "id": "gc:5566",
-  "lastSeen": "2026-12-05T08:30:19-07:00",
+  "lastSeen": "2026-12-05T09:30:19-07:00",
   "neighborhood": "renfrew",
   "recurrence": {
    "label": "weekly, Fridays 11am-12:30pm",
