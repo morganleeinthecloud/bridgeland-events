@@ -672,6 +672,33 @@
    "name": "Renfrew Community Association (Social Room)"
   }
  },
+ "gc:4362": {
+  "allDay": false,
+  "category": "social",
+  "description": "Friday night out in the Renfrew Social Room - cheap drinks, shuffleboard, pool, foosball, darts and board games; minors welcome with a parent.",
+  "end": "2026-11-27T22:00:00-07:00",
+  "firstSeen": "2026-10-16T08:15:00-06:00",
+  "id": "gc:4362",
+  "lastSeen": "2026-10-16T08:30:03-06:00",
+  "neighborhood": "renfrew",
+  "recurrence": {
+   "label": "every Friday",
+   "seriesId": "renfrew-pub-night"
+  },
+  "source": {
+   "kind": "community-site",
+   "name": "Renfrew CA \u00b7 getcommunal",
+   "url": "https://renfrew.getcommunal.com/parent_programs"
+  },
+  "start": "2026-11-27T18:00:00-07:00",
+  "status": "upcoming",
+  "timezone": "America/Edmonton",
+  "title": "Community Pub Night",
+  "venue": {
+   "address": "811 Radford Road NE",
+   "name": "Renfrew Community Association (Social Room)"
+  }
+ },
  "gc:4779": {
   "allDay": false,
   "category": "class",
@@ -769,6 +796,28 @@
    "name": "Renfrew Community Association"
   }
  },
+ "gc:5018": {
+  "allDay": false,
+  "category": "family",
+  "description": "Final Jellybean Dance of the year - music, dancing, prizes and concession, pub open all evening. Bring a new, unwrapped toy or gift card for the Women's Centre of Calgary Toy Room.",
+  "end": "2026-11-27T21:00:00-07:00",
+  "firstSeen": "2026-10-16T08:15:00-06:00",
+  "id": "gc:5018",
+  "lastSeen": "2026-10-16T08:30:03-06:00",
+  "neighborhood": "renfrew",
+  "source": {
+   "kind": "community-site",
+   "name": "Renfrew CA \u00b7 getcommunal",
+   "url": "https://renfrew.getcommunal.com/parent_programs"
+  },
+  "start": "2026-11-27T18:00:00-07:00",
+  "status": "upcoming",
+  "timezone": "America/Edmonton",
+  "title": "Jellybean Dance: Holiday edition",
+  "venue": {
+   "name": "Renfrew Community Association"
+  }
+ },
  "gc:5035": {
   "allDay": false,
   "category": "class",
@@ -789,6 +838,33 @@
   "title": "Makers Mingle: Holiday Card Making",
   "venue": {
    "name": "Renfrew Community Association"
+  }
+ },
+ "gc:5566": {
+  "allDay": false,
+  "category": "family",
+  "description": "Co-op playgroup for toddlers and their caregivers, weekly in the West Hall.",
+  "end": "2026-11-27T12:30:00-07:00",
+  "firstSeen": "2026-11-16T07:02:31-07:00",
+  "id": "gc:5566",
+  "lastSeen": "2026-11-16T07:30:13-07:00",
+  "neighborhood": "renfrew",
+  "recurrence": {
+   "label": "weekly, Fridays 11am-12:30pm",
+   "seriesId": "renfrew-tiny-tots"
+  },
+  "source": {
+   "kind": "community-site",
+   "name": "Renfrew CA \u00b7 getcommunal",
+   "url": "https://renfrew.getcommunal.com/parent_programs"
+  },
+  "start": "2026-11-27T11:00:00-07:00",
+  "status": "upcoming",
+  "timezone": "America/Edmonton",
+  "title": "Tiny Tots Co-op Playgroup",
+  "venue": {
+   "address": "811 Radford Rd NE",
+   "name": "Renfrew Community Association \u2014 West Hall"
   }
  },
  "gc:726": {

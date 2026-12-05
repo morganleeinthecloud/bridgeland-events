@@ -1,92 +1,16 @@
 {
  "version": 1,
- "generatedAt": "2026-12-03T07:30:19-07:00",
- "scannedAt": "2026-12-04T07:30:19-07:00",
+ "generatedAt": "2026-12-05T07:30:19-07:00",
+ "scannedAt": "2026-12-05T07:30:19-07:00",
  "window": {
-  "from": "2026-11-27",
+  "from": "2026-11-28",
   "to": "2027-01-29"
  },
  "counts": {
-  "total": 40,
+  "total": 37,
   "new": 0
  },
  "events": [
-  {
-   "id": "gc:5566",
-   "title": "Tiny Tots Co-op Playgroup",
-   "start": "2026-11-27T11:00:00-07:00",
-   "end": "2026-11-27T12:30:00-07:00",
-   "allDay": false,
-   "timezone": "America/Edmonton",
-   "neighborhood": "renfrew",
-   "category": "family",
-   "source": {
-    "kind": "community-site",
-    "name": "Renfrew CA \u00b7 getcommunal",
-    "url": "https://renfrew.getcommunal.com/parent_programs"
-   },
-   "description": "Co-op playgroup for toddlers and their caregivers, weekly in the West Hall.",
-   "venue": {
-    "name": "Renfrew Community Association \u2014 West Hall",
-    "address": "811 Radford Rd NE"
-   },
-   "recurrence": {
-    "label": "weekly, Fridays 11am-12:30pm",
-    "seriesId": "renfrew-tiny-tots"
-   },
-   "firstSeen": "2026-11-16T07:02:31-07:00",
-   "lastSeen": "2026-11-16T07:30:13-07:00",
-   "status": "upcoming"
-  },
-  {
-   "id": "gc:4362",
-   "title": "Community Pub Night",
-   "start": "2026-11-27T18:00:00-07:00",
-   "end": "2026-11-27T22:00:00-07:00",
-   "allDay": false,
-   "timezone": "America/Edmonton",
-   "neighborhood": "renfrew",
-   "category": "social",
-   "source": {
-    "kind": "community-site",
-    "name": "Renfrew CA \u00b7 getcommunal",
-    "url": "https://renfrew.getcommunal.com/parent_programs"
-   },
-   "description": "Friday night out in the Renfrew Social Room - cheap drinks, shuffleboard, pool, foosball, darts and board games; minors welcome with a parent.",
-   "firstSeen": "2026-10-16T08:15:00-06:00",
-   "lastSeen": "2026-10-16T08:30:03-06:00",
-   "status": "upcoming",
-   "venue": {
-    "name": "Renfrew Community Association (Social Room)",
-    "address": "811 Radford Road NE"
-   },
-   "recurrence": {
-    "label": "every Friday",
-    "seriesId": "renfrew-pub-night"
-   }
-  },
-  {
-   "id": "gc:5018",
-   "title": "Jellybean Dance: Holiday edition",
-   "start": "2026-11-27T18:00:00-07:00",
-   "end": "2026-11-27T21:00:00-07:00",
-   "allDay": false,
-   "timezone": "America/Edmonton",
-   "neighborhood": "renfrew",
-   "category": "family",
-   "source": {
-    "kind": "community-site",
-    "name": "Renfrew CA \u00b7 getcommunal",
-    "url": "https://renfrew.getcommunal.com/parent_programs"
-   },
-   "description": "Final Jellybean Dance of the year - music, dancing, prizes and concession, pub open all evening. Bring a new, unwrapped toy or gift card for the Women's Centre of Calgary Toy Room.",
-   "firstSeen": "2026-10-16T08:15:00-06:00",
-   "lastSeen": "2026-10-16T08:30:03-06:00",
-   "status": "upcoming",
-   "venue": {
-    "name": "Renfrew Community Association"
-   }
-  },
   {
    "id": "fb:brcacalgary:sewschool-stitch-1128",
    "title": "Sew School: Stitch (machine sewing, ages 9-12)",
