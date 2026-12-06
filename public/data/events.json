@@ -1,107 +1,16 @@
 {
  "version": 1,
- "generatedAt": "2026-12-05T09:30:19-07:00",
- "scannedAt": "2026-12-05T09:30:19-07:00",
+ "generatedAt": "2026-12-06T07:30:20-07:00",
+ "scannedAt": "2026-12-06T07:30:20-07:00",
  "window": {
-  "from": "2026-11-28",
+  "from": "2026-11-29",
   "to": "2027-01-29"
  },
  "counts": {
-  "total": 37,
-  "new": 3
+  "total": 33,
+  "new": 0
  },
  "events": [
-  {
-   "id": "fb:brcacalgary:sewschool-stitch-1128",
-   "title": "Sew School: Stitch (machine sewing, ages 9-12)",
-   "start": "2026-11-28T00:00:00-07:00",
-   "allDay": true,
-   "timezone": "America/Edmonton",
-   "neighborhood": "bridgeland",
-   "category": "class",
-   "venue": {
-    "name": "Bridgeland Riverside Community Center",
-    "address": "917 Centre Ave NE"
-   },
-   "description": "Machine-sewing session 3 of 3 (Nov 14, 21 & 28), ages 9-12, at the community centre. Registration at sewschoolcalgary.com.",
-   "source": {
-    "kind": "facebook-page",
-    "name": "BRCA (Bridgeland-Riverside Community Association)",
-    "url": "https://www.facebook.com/BRCACalgary/"
-   },
-   "firstSeen": "2026-10-07T08:20:00-06:00",
-   "lastSeen": "2026-10-07T08:30:00-06:00",
-   "status": "upcoming"
-  },
-  {
-   "id": "web:cmc-holiday-1128",
-   "title": "Holiday Market",
-   "start": "2026-11-28T11:00:00-07:00",
-   "end": "2026-11-28T18:00:00-06:00",
-   "allDay": false,
-   "timezone": "America/Edmonton",
-   "neighborhood": "renfrew",
-   "category": "market",
-   "status": "upcoming",
-   "venue": {
-    "name": "Renfrew Community Association",
-    "address": "811 Radford Rd NE"
-   },
-   "source": {
-    "kind": "community-site",
-    "name": "changemakerscollective.ca",
-    "url": "https://changemakerscollective.ca/vendors"
-   },
-   "description": "Change Makers Collective holiday market with local makers at the Renfrew Community Association.",
-   "firstSeen": "2026-09-21T08:04:47-06:00",
-   "lastSeen": "2026-10-06T08:30:59-06:00"
-  },
-  {
-   "id": "fb:6347923513:event-1111589305137155",
-   "title": "Assumption Pyrogie Bazaar",
-   "start": "2026-11-28T14:00:00-07:00",
-   "end": "2026-11-28T17:00:00-07:00",
-   "allDay": false,
-   "neighborhood": "riverside",
-   "category": "market",
-   "venue": {
-    "name": "Assumption of the Blessed Virgin Mary Ukrainian Catholic Church",
-    "address": "704 6 St NE, Calgary"
-   },
-   "description": "Annual perogy bazaar: homemade Ukrainian food, baking and gifts for the Christmas season.",
-   "source": {
-    "kind": "facebook-group",
-    "name": "Bridgeland/Riverside",
-    "url": "https://www.facebook.com/events/1111589305137155/"
-   },
-   "firstSeen": "2026-11-26T07:03:05-07:00",
-   "status": "upcoming",
-   "timezone": "America/Edmonton",
-   "lastSeen": "2026-11-26T07:30:17-07:00"
-  },
-  {
-   "id": "fb:brcacalgary:tannenbaum-1128",
-   "title": "Tannenbaum Lighting Festival",
-   "start": "2026-11-28T17:00:00-07:00",
-   "allDay": false,
-   "neighborhood": "bridgeland",
-   "category": "social",
-   "venue": {
-    "name": "St. Matthew Lutheran Church",
-    "address": "66 7th St NE, Calgary"
-   },
-   "cost": "Free; cash donations to German Education in Calgary",
-   "description": "German Advent concert with the German Ladies Choir, German Canadian Male Chorus, German Children's Choir and Calgary Opera emerging artists, followed by hot chocolate and German baking. Doors 4:30pm.",
-   "source": {
-    "kind": "facebook-page",
-    "name": "BRCACalgary",
-    "url": "https://www.facebook.com/BRCACalgary/posts/pfbid02czspquaqCzFiaqt9exVp8xHdm9nn1wPTy1zMyMskvQFLTctD2ShHFJNgpnnH8sRcl"
-   },
-   "firstSeen": "2026-11-17T07:02:21-07:00",
-   "status": "upcoming",
-   "timezone": "America/Edmonton",
-   "lastSeen": "2026-11-17T07:30:14-07:00"
-  },
   {
    "id": "fb:6347923513:juniorjewels-1129",
    "title": "Junior Jewels Children's Holiday Market",
