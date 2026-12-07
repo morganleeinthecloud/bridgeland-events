@@ -121,6 +121,29 @@
    "name": "Rehabilitation Society of Calgary"
   }
  },
+ "fb:6347923513:juniorjewels-1129": {
+  "allDay": false,
+  "category": "market",
+  "cost": "All items under $10",
+  "description": "Kids 0-10 shop for family gifts with a Junior Jewels shopping assistant, then have them wrapped; parents wait outside.",
+  "end": "2026-11-29T16:00:00-07:00",
+  "firstSeen": "2026-11-28T08:00:00-07:00",
+  "id": "fb:6347923513:juniorjewels-1129",
+  "lastSeen": "2026-11-28T07:30:17-07:00",
+  "neighborhood": "bridgeland",
+  "source": {
+   "kind": "facebook-group",
+   "name": "Bridgeland/Riverside",
+   "url": "https://www.facebook.com/groups/6347923513/"
+  },
+  "start": "2026-11-29T13:00:00-07:00",
+  "status": "upcoming",
+  "timezone": "America/Edmonton",
+  "title": "Junior Jewels Children's Holiday Market",
+  "venue": {
+   "name": "St. Andrew's Heights Community Centre"
+  }
+ },
  "fb:brcacalgary:seniors-qigong-1104": {
   "allDay": false,
   "category": "class",
