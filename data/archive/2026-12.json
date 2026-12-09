@@ -1,0 +1,57 @@
+{
+ "fb:brcacalgary:seniors-strengthbegin-1201": {
+  "allDay": false,
+  "category": "class",
+  "cost": "$90 for the series",
+  "description": "Beginner strength training for seniors, Tuesdays 2:30-3:30pm, Nov 3 to Dec 8; register at brcacalgary.org.",
+  "end": "2026-12-01T15:30:00-07:00",
+  "firstSeen": "2026-11-03T08:02:53-06:00",
+  "id": "fb:brcacalgary:seniors-strengthbegin-1201",
+  "lastSeen": "2026-11-03T07:30:09-07:00",
+  "neighborhood": "bridgeland",
+  "recurrence": {
+   "label": "Tuesdays, Nov 3 - Dec 8",
+   "seriesId": "brca-seniors-exercise"
+  },
+  "source": {
+   "kind": "facebook-page",
+   "name": "Bridgeland-Riverside Community Association",
+   "url": "https://www.facebook.com/BRCACalgary/"
+  },
+  "start": "2026-12-01T14:30:00-07:00",
+  "status": "upcoming",
+  "timezone": "America/Edmonton",
+  "title": "Beginner Strength Training with Kim (55+ class)",
+  "venue": {
+   "address": "917 Centre Ave NE",
+   "name": "BRCA Hall (downstairs)"
+  }
+ },
+ "web:brca-walkgroup-1201": {
+  "allDay": false,
+  "category": "outdoors",
+  "description": "Weekly Tuesday evening neighbourhood walk, meet at BRCA Hall.",
+  "end": "2026-12-01T19:45:00-07:00",
+  "firstSeen": "2026-11-26T07:03:05-07:00",
+  "id": "web:brca-walkgroup-1201",
+  "lastSeen": "2026-11-29T09:30:18-07:00",
+  "neighborhood": "bridgeland",
+  "recurrence": {
+   "label": "every Tuesday",
+   "seriesId": "bridgeland-walking-group"
+  },
+  "source": {
+   "kind": "community-site",
+   "name": "BRCA",
+   "url": "https://brcacalgary.org/"
+  },
+  "start": "2026-12-01T18:45:00-07:00",
+  "status": "upcoming",
+  "timezone": "America/Edmonton",
+  "title": "Bridgeland Walking Group",
+  "venue": {
+   "address": "917 Centre Ave NE",
+   "name": "BRCA Hall"
+  }
+ }
+}

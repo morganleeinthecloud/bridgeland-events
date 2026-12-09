@@ -1,71 +1,16 @@
 {
  "version": 1,
- "generatedAt": "2026-12-08T07:30:20-07:00",
- "scannedAt": "2026-12-08T07:30:20-07:00",
+ "generatedAt": "2026-12-09T07:30:21-07:00",
+ "scannedAt": "2026-12-09T07:30:21-07:00",
  "window": {
-  "from": "2026-12-01",
+  "from": "2026-12-02",
   "to": "2027-01-29"
  },
  "counts": {
-  "total": 31,
+  "total": 29,
   "new": 0
  },
  "events": [
-  {
-   "id": "fb:brcacalgary:seniors-strengthbegin-1201",
-   "title": "Beginner Strength Training with Kim (55+ class)",
-   "start": "2026-12-01T14:30:00-07:00",
-   "end": "2026-12-01T15:30:00-07:00",
-   "allDay": false,
-   "neighborhood": "bridgeland",
-   "category": "class",
-   "venue": {
-    "name": "BRCA Hall (downstairs)",
-    "address": "917 Centre Ave NE"
-   },
-   "cost": "$90 for the series",
-   "description": "Beginner strength training for seniors, Tuesdays 2:30-3:30pm, Nov 3 to Dec 8; register at brcacalgary.org.",
-   "source": {
-    "kind": "facebook-page",
-    "name": "Bridgeland-Riverside Community Association",
-    "url": "https://www.facebook.com/BRCACalgary/"
-   },
-   "recurrence": {
-    "label": "Tuesdays, Nov 3 - Dec 8",
-    "seriesId": "brca-seniors-exercise"
-   },
-   "firstSeen": "2026-11-03T08:02:53-06:00",
-   "status": "upcoming",
-   "timezone": "America/Edmonton",
-   "lastSeen": "2026-11-03T07:30:09-07:00"
-  },
-  {
-   "id": "web:brca-walkgroup-1201",
-   "title": "Bridgeland Walking Group",
-   "start": "2026-12-01T18:45:00-07:00",
-   "allDay": false,
-   "neighborhood": "bridgeland",
-   "category": "outdoors",
-   "venue": {
-    "name": "BRCA Hall",
-    "address": "917 Centre Ave NE"
-   },
-   "description": "Weekly Tuesday evening neighbourhood walk, meet at BRCA Hall.",
-   "source": {
-    "kind": "community-site",
-    "name": "BRCA",
-    "url": "https://brcacalgary.org/"
-   },
-   "recurrence": {
-    "label": "every Tuesday",
-    "seriesId": "bridgeland-walking-group"
-   },
-   "firstSeen": "2026-11-26T07:03:05-07:00",
-   "status": "upcoming",
-   "timezone": "America/Edmonton",
-   "lastSeen": "2026-11-29T09:30:18-07:00",
-   "end": "2026-12-01T19:45:00-07:00"
-  },
   {
    "id": "web:brca-seniorgames-1202",
    "title": "Senior Games Day",
