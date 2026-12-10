@@ -1,4 +1,32 @@
 {
+ "fb:brcacalgary:seniors-qigong-1202": {
+  "allDay": false,
+  "category": "class",
+  "cost": "$90 for the series",
+  "description": "Qigong class for seniors, Wednesdays 2:30-3:30pm, Nov 4 to Dec 16 (no class Nov 11); register at brcacalgary.org.",
+  "end": "2026-12-02T15:30:00-07:00",
+  "firstSeen": "2026-11-03T08:02:53-06:00",
+  "id": "fb:brcacalgary:seniors-qigong-1202",
+  "lastSeen": "2026-11-03T07:30:09-07:00",
+  "neighborhood": "bridgeland",
+  "recurrence": {
+   "label": "Wednesdays, Nov 4 - Dec 16",
+   "seriesId": "brca-seniors-exercise"
+  },
+  "source": {
+   "kind": "facebook-page",
+   "name": "Bridgeland-Riverside Community Association",
+   "url": "https://www.facebook.com/BRCACalgary/"
+  },
+  "start": "2026-12-02T14:30:00-07:00",
+  "status": "upcoming",
+  "timezone": "America/Edmonton",
+  "title": "Qigong with Kim (55+ class)",
+  "venue": {
+   "address": "917 Centre Ave NE",
+   "name": "BRCA Hall (downstairs)"
+  }
+ },
  "fb:brcacalgary:seniors-strengthbegin-1201": {
   "allDay": false,
   "category": "class",
@@ -25,6 +53,61 @@
   "venue": {
    "address": "917 Centre Ave NE",
    "name": "BRCA Hall (downstairs)"
+  }
+ },
+ "fb:brcacalgary:tripleb-yoga-1202": {
+  "allDay": false,
+  "category": "class",
+  "cost": "$20 drop-in / $18 per class with a package",
+  "description": "Gentle yoga with Erin, curvy yoga instructor; bring your mat and any props. Call or text 403-608-4564 to register.",
+  "end": "2026-12-02T20:30:00-07:00",
+  "firstSeen": "2026-11-10T07:02:56-07:00",
+  "id": "fb:brcacalgary:tripleb-yoga-1202",
+  "lastSeen": "2026-11-10T07:30:11-07:00",
+  "neighborhood": "bridgeland",
+  "recurrence": {
+   "label": "Wednesdays, 7:30pm",
+   "seriesId": "brca-tripleb-yoga"
+  },
+  "source": {
+   "kind": "facebook-page",
+   "name": "Bridgeland-Riverside Community Association",
+   "url": "https://www.facebook.com/BRCACalgary/"
+  },
+  "start": "2026-12-02T19:30:00-07:00",
+  "status": "upcoming",
+  "timezone": "America/Edmonton",
+  "title": "Triple B Yoga: Gentle Yoga (Erin)",
+  "venue": {
+   "address": "917 Centre Ave NE",
+   "name": "BRCA Hall, Lantern Room"
+  }
+ },
+ "web:brca-seniorgames-1202": {
+  "allDay": false,
+  "category": "social",
+  "description": "Drop-in games afternoon for seniors.",
+  "end": "2026-12-02T14:00:00-07:00",
+  "firstSeen": "2026-10-19T08:02:29-06:00",
+  "id": "web:brca-seniorgames-1202",
+  "lastSeen": "2026-12-02T09:30:18-07:00",
+  "neighborhood": "bridgeland",
+  "recurrence": {
+   "label": "alternate Wednesdays",
+   "seriesId": "brca-senior-games"
+  },
+  "source": {
+   "kind": "community-site",
+   "name": "Bridgeland-Riverside CA",
+   "url": "https://brcacalgary.org/"
+  },
+  "start": "2026-12-02T13:00:00-07:00",
+  "status": "upcoming",
+  "timezone": "America/Edmonton",
+  "title": "Senior Games Day",
+  "venue": {
+   "address": "917 Centre Ave NE",
+   "name": "BRCA Hall (upstairs Lantern room)"
   }
  },
  "web:brca-walkgroup-1201": {
