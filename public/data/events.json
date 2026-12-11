@@ -1,39 +1,16 @@
 {
  "version": 1,
- "generatedAt": "2026-12-10T09:30:21-07:00",
- "scannedAt": "2026-12-10T09:30:21-07:00",
+ "generatedAt": "2026-12-11T07:30:21-07:00",
+ "scannedAt": "2026-12-11T07:30:21-07:00",
  "window": {
-  "from": "2026-12-03",
+  "from": "2026-12-04",
   "to": "2027-02-05"
  },
  "counts": {
-  "total": 30,
-  "new": 3
+  "total": 29,
+  "new": 0
  },
  "events": [
-  {
-   "id": "web:brca-seniorsholiday-1203",
-   "title": "Seniors Holiday Party",
-   "start": "2026-12-03T12:00:00-07:00",
-   "end": "2026-12-03T14:00:00-07:00",
-   "allDay": false,
-   "neighborhood": "bridgeland",
-   "category": "social",
-   "venue": {
-    "name": "BRCA Hall",
-    "address": "917 Centre Ave NE"
-   },
-   "description": "Holiday party for seniors; register by email to programs@brcacalgary.org.",
-   "source": {
-    "kind": "community-site",
-    "name": "Bridgeland-Riverside CA",
-    "url": "https://brcacalgary.org/"
-   },
-   "firstSeen": "2026-10-24T08:05:00-06:00",
-   "status": "upcoming",
-   "timezone": "America/Edmonton",
-   "lastSeen": "2026-12-02T07:30:18-07:00"
-  },
   {
    "id": "gc:5567",
    "title": "Tiny Tots Co-op Playgroup",

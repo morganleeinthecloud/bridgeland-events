@@ -110,6 +110,29 @@
    "name": "BRCA Hall (upstairs Lantern room)"
   }
  },
+ "web:brca-seniorsholiday-1203": {
+  "allDay": false,
+  "category": "social",
+  "description": "Holiday party for seniors; register by email to programs@brcacalgary.org.",
+  "end": "2026-12-03T14:00:00-07:00",
+  "firstSeen": "2026-10-24T08:05:00-06:00",
+  "id": "web:brca-seniorsholiday-1203",
+  "lastSeen": "2026-12-02T07:30:18-07:00",
+  "neighborhood": "bridgeland",
+  "source": {
+   "kind": "community-site",
+   "name": "Bridgeland-Riverside CA",
+   "url": "https://brcacalgary.org/"
+  },
+  "start": "2026-12-03T12:00:00-07:00",
+  "status": "upcoming",
+  "timezone": "America/Edmonton",
+  "title": "Seniors Holiday Party",
+  "venue": {
+   "address": "917 Centre Ave NE",
+   "name": "BRCA Hall"
+  }
+ },
  "web:brca-walkgroup-1201": {
   "allDay": false,
   "category": "outdoors",
