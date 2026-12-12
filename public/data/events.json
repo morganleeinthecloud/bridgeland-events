@@ -1,89 +1,16 @@
 {
  "version": 1,
- "generatedAt": "2026-12-11T07:30:21-07:00",
- "scannedAt": "2026-12-11T07:30:21-07:00",
+ "generatedAt": "2026-12-12T07:30:22-07:00",
+ "scannedAt": "2026-12-12T07:30:22-07:00",
  "window": {
-  "from": "2026-12-04",
+  "from": "2026-12-06",
   "to": "2027-02-05"
  },
  "counts": {
-  "total": 29,
-  "new": 0
+  "total": 31,
+  "new": 5
  },
  "events": [
-  {
-   "id": "gc:5567",
-   "title": "Tiny Tots Co-op Playgroup",
-   "start": "2026-12-04T11:00:00-07:00",
-   "end": "2026-12-04T12:30:00-07:00",
-   "allDay": false,
-   "timezone": "America/Edmonton",
-   "neighborhood": "renfrew",
-   "category": "family",
-   "source": {
-    "kind": "community-site",
-    "name": "Renfrew CA (getcommunal)",
-    "url": "https://renfrew.getcommunal.com/parent_programs"
-   },
-   "description": "Drop-in playgroup for toddlers and caregivers.",
-   "venue": {
-    "name": "Renfrew Community Association - West Hall (Lower)",
-    "address": "811 Radford Rd NE"
-   },
-   "recurrence": {
-    "label": "weekly, Fridays 11am-12:30pm",
-    "seriesId": "renfrew-tiny-tots"
-   },
-   "firstSeen": "2026-11-16T07:02:31-07:00",
-   "lastSeen": "2026-12-02T09:30:18-07:00",
-   "status": "upcoming"
-  },
-  {
-   "id": "gc:4363",
-   "title": "Community Pub Night",
-   "start": "2026-12-04T18:00:00-07:00",
-   "end": "2026-12-04T22:00:00-07:00",
-   "allDay": false,
-   "timezone": "America/Edmonton",
-   "neighborhood": "renfrew",
-   "category": "food-drink",
-   "source": {
-    "kind": "community-site",
-    "name": "Renfrew CA (getcommunal)",
-    "url": "https://renfrew.getcommunal.com/parent_programs"
-   },
-   "description": "Volunteer-run neighbourhood pub in the community centre basement; members and guests.",
-   "firstSeen": "2026-10-16T08:15:00-06:00",
-   "lastSeen": "2026-12-02T07:30:18-07:00",
-   "status": "upcoming",
-   "venue": {
-    "name": "Renfrew Social Room",
-    "address": "811 Radford Rd NE"
-   },
-   "recurrence": {
-    "label": "Fridays",
-    "seriesId": "renfrew-pub-night"
-   }
-  },
-  {
-   "id": "cal:0dpnaegb",
-   "title": "Bricks and Brews Lego Fun",
-   "start": "2026-12-04T18:00:00-07:00",
-   "end": "2026-12-04T20:00:00-07:00",
-   "allDay": false,
-   "neighborhood": "renfrew",
-   "category": "family",
-   "description": "Lego building evening listed on the Renfrew Community Association calendar.",
-   "source": {
-    "kind": "community-site",
-    "name": "Renfrew Community Association calendar",
-    "url": "https://www.renfrewyyc.ca/events"
-   },
-   "firstSeen": "2026-12-03T07:02:51-07:00",
-   "status": "upcoming",
-   "timezone": "America/Edmonton",
-   "lastSeen": "2026-12-03T07:30:19-07:00"
-  },
   {
    "id": "web:brca-holidaymarket-1206",
    "title": "Bridgeland Riverside Farmers Market \u2014 Holiday Market",
@@ -353,6 +280,33 @@
    "timezone": "America/Edmonton"
   },
   {
+   "id": "gc:5880",
+   "title": "Tiny Tots Co-op Playgroup",
+   "start": "2026-12-18T11:30:00-07:00",
+   "end": "2026-12-18T13:00:00-07:00",
+   "allDay": false,
+   "timezone": "America/Edmonton",
+   "neighborhood": "renfrew",
+   "category": "family",
+   "source": {
+    "kind": "community-site",
+    "name": "Renfrew CA (getcommunal)",
+    "url": "https://renfrew.getcommunal.com/parent_programs"
+   },
+   "description": "Drop-in co-op playgroup for toddlers and caregivers in the Renfrew community centre.",
+   "firstSeen": "2026-12-12T07:03:18-07:00",
+   "lastSeen": "2026-12-12T07:30:22-07:00",
+   "status": "upcoming",
+   "venue": {
+    "name": "Renfrew Community Association - West Hall (Lower)",
+    "address": "811 Radford Rd NE"
+   },
+   "recurrence": {
+    "label": "Fridays",
+    "seriesId": "renfrew-tiny-tots"
+   }
+  },
+  {
    "id": "gc:4875",
    "title": "Community Pub Night - Christmas Sweater Night",
    "start": "2026-12-18T18:00:00-07:00",
@@ -442,6 +396,60 @@
    "status": "upcoming",
    "timezone": "America/Edmonton",
    "lastSeen": "2026-11-08T07:30:11-07:00"
+  },
+  {
+   "id": "gc:5881",
+   "title": "Tiny Tots Co-op Playgroup",
+   "start": "2027-01-08T11:30:00-07:00",
+   "end": "2027-01-08T13:00:00-07:00",
+   "allDay": false,
+   "timezone": "America/Edmonton",
+   "neighborhood": "renfrew",
+   "category": "family",
+   "source": {
+    "kind": "community-site",
+    "name": "Renfrew CA (getcommunal)",
+    "url": "https://renfrew.getcommunal.com/parent_programs"
+   },
+   "description": "Drop-in co-op playgroup for toddlers and caregivers in the Renfrew community centre.",
+   "firstSeen": "2026-12-12T07:03:18-07:00",
+   "lastSeen": "2026-12-12T07:30:22-07:00",
+   "status": "upcoming",
+   "venue": {
+    "name": "Renfrew Community Association - West Hall (Lower)",
+    "address": "811 Radford Rd NE"
+   },
+   "recurrence": {
+    "label": "Fridays",
+    "seriesId": "renfrew-tiny-tots"
+   }
+  },
+  {
+   "id": "gc:5882",
+   "title": "Tiny Tots Co-op Playgroup",
+   "start": "2027-01-15T11:30:00-07:00",
+   "end": "2027-01-15T13:00:00-07:00",
+   "allDay": false,
+   "timezone": "America/Edmonton",
+   "neighborhood": "renfrew",
+   "category": "family",
+   "source": {
+    "kind": "community-site",
+    "name": "Renfrew CA (getcommunal)",
+    "url": "https://renfrew.getcommunal.com/parent_programs"
+   },
+   "description": "Drop-in co-op playgroup for toddlers and caregivers in the Renfrew community centre.",
+   "firstSeen": "2026-12-12T07:03:18-07:00",
+   "lastSeen": "2026-12-12T07:30:22-07:00",
+   "status": "upcoming",
+   "venue": {
+    "name": "Renfrew Community Association - West Hall (Lower)",
+    "address": "811 Radford Rd NE"
+   },
+   "recurrence": {
+    "label": "Fridays",
+    "seriesId": "renfrew-tiny-tots"
+   }
   },
   {
    "id": "gc:5813",
@@ -576,6 +584,33 @@
    "lastSeen": "2026-11-08T07:30:11-07:00"
   },
   {
+   "id": "gc:5883",
+   "title": "Tiny Tots Co-op Playgroup",
+   "start": "2027-01-22T11:30:00-07:00",
+   "end": "2027-01-22T13:00:00-07:00",
+   "allDay": false,
+   "timezone": "America/Edmonton",
+   "neighborhood": "renfrew",
+   "category": "family",
+   "source": {
+    "kind": "community-site",
+    "name": "Renfrew CA (getcommunal)",
+    "url": "https://renfrew.getcommunal.com/parent_programs"
+   },
+   "description": "Drop-in co-op playgroup for toddlers and caregivers in the Renfrew community centre.",
+   "firstSeen": "2026-12-12T07:03:18-07:00",
+   "lastSeen": "2026-12-12T07:30:22-07:00",
+   "status": "upcoming",
+   "venue": {
+    "name": "Renfrew Community Association - West Hall (Lower)",
+    "address": "811 Radford Rd NE"
+   },
+   "recurrence": {
+    "label": "Fridays",
+    "seriesId": "renfrew-tiny-tots"
+   }
+  },
+  {
    "id": "gc:5473",
    "title": "Sewcial Club",
    "start": "2027-01-22T18:00:00-07:00",
@@ -648,6 +683,33 @@
    "status": "upcoming",
    "timezone": "America/Edmonton",
    "lastSeen": "2026-12-10T07:30:21-07:00"
+  },
+  {
+   "id": "gc:5884",
+   "title": "Tiny Tots Co-op Playgroup",
+   "start": "2027-01-29T11:30:00-07:00",
+   "end": "2027-01-29T13:00:00-07:00",
+   "allDay": false,
+   "timezone": "America/Edmonton",
+   "neighborhood": "renfrew",
+   "category": "family",
+   "source": {
+    "kind": "community-site",
+    "name": "Renfrew CA (getcommunal)",
+    "url": "https://renfrew.getcommunal.com/parent_programs"
+   },
+   "description": "Drop-in co-op playgroup for toddlers and caregivers in the Renfrew community centre.",
+   "firstSeen": "2026-12-12T07:03:18-07:00",
+   "lastSeen": "2026-12-12T07:30:22-07:00",
+   "status": "upcoming",
+   "venue": {
+    "name": "Renfrew Community Association - West Hall (Lower)",
+    "address": "811 Radford Rd NE"
+   },
+   "recurrence": {
+    "label": "Fridays",
+    "seriesId": "renfrew-tiny-tots"
+   }
   },
   {
    "id": "web:renfrew-jellybean-0129",

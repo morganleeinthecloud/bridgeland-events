@@ -6,41 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:Bridgeland & Renfrew Events
 X-WR-TIMEZONE:America/Edmonton
 BEGIN:VEVENT
-UID:gc:5567@bridgeland-events
-DTSTAMP:20261211T143021Z
-DTSTART:20261204T180000Z
-DTEND:20261204T193000Z
-SUMMARY:Tiny Tots Co-op Playgroup
-DESCRIPTION:Drop-in playgroup for toddlers and caregivers. | Area: renfre
- w | Source: Renfrew CA (getcommunal) | https://renfrew.getcommunal.com/p
- arent_programs
-LOCATION:Renfrew Community Association - West Hall (Lower), 811 Radford R
- d NE
-END:VEVENT
-BEGIN:VEVENT
-UID:gc:4363@bridgeland-events
-DTSTAMP:20261211T143021Z
-DTSTART:20261205T010000Z
-DTEND:20261205T050000Z
-SUMMARY:Community Pub Night
-DESCRIPTION:Volunteer-run neighbourhood pub in the community centre basem
- ent; members and guests. | Area: renfrew | Source: Renfrew CA (getcommun
- al) | https://renfrew.getcommunal.com/parent_programs
-LOCATION:Renfrew Social Room, 811 Radford Rd NE
-END:VEVENT
-BEGIN:VEVENT
-UID:cal:0dpnaegb@bridgeland-events
-DTSTAMP:20261211T143021Z
-DTSTART:20261205T010000Z
-DTEND:20261205T030000Z
-SUMMARY:Bricks and Brews Lego Fun
-DESCRIPTION:Lego building evening listed on the Renfrew Community Associa
- tion calendar. | Area: renfrew | Source: Renfrew Community Association c
- alendar | https://www.renfrewyyc.ca/events
-END:VEVENT
-BEGIN:VEVENT
 UID:web:brca-holidaymarket-1206@bridgeland-events
-DTSTAMP:20261211T143021Z
+DTSTAMP:20261212T143022Z
 DTSTART:20261206T180000Z
 DTEND:20261206T230000Z
 SUMMARY:Bridgeland Riverside Farmers Market — Holiday Market
@@ -51,7 +18,7 @@ LOCATION:BRCA Hall, 917 Centre Ave NE
 END:VEVENT
 BEGIN:VEVENT
 UID:fb:brcacalgary:seniors-yoga-1207@bridgeland-events
-DTSTAMP:20261211T143021Z
+DTSTAMP:20261212T143022Z
 DTSTART:20261207T170000Z
 DTEND:20261207T180000Z
 SUMMARY:Beginner Yoga with Vlada (55+ class)
@@ -63,7 +30,7 @@ LOCATION:BRCA Hall (downstairs), 917 Centre Ave NE
 END:VEVENT
 BEGIN:VEVENT
 UID:fb:brcacalgary:seniors-strengthbegin-1208@bridgeland-events
-DTSTAMP:20261211T143021Z
+DTSTAMP:20261212T143022Z
 DTSTART:20261208T213000Z
 DTEND:20261208T223000Z
 SUMMARY:Beginner Strength Training with Kim (55+ class)
@@ -75,7 +42,7 @@ LOCATION:BRCA Hall (downstairs), 917 Centre Ave NE
 END:VEVENT
 BEGIN:VEVENT
 UID:fb:brcacalgary:seniors-qigong-1209@bridgeland-events
-DTSTAMP:20261211T143021Z
+DTSTAMP:20261212T143022Z
 DTSTART:20261209T213000Z
 DTEND:20261209T223000Z
 SUMMARY:Qigong with Kim (55+ class)
@@ -87,7 +54,7 @@ LOCATION:BRCA Hall (downstairs), 917 Centre Ave NE
 END:VEVENT
 BEGIN:VEVENT
 UID:fb:6347923513:10166093919253514@bridgeland-events
-DTSTAMP:20261211T143021Z
+DTSTAMP:20261212T143022Z
 DTSTART:20261210T013000Z
 DTEND:20261210T043000Z
 SUMMARY:Holiday Printmaking Workshop (Bridgeland Art Camp, adults)
@@ -100,7 +67,7 @@ LOCATION:Bridgeland Riverside Community Association (BRCA Hall), 917 Cent
 END:VEVENT
 BEGIN:VEVENT
 UID:fb:brcacalgary:tripleb-yoga-1209@bridgeland-events
-DTSTAMP:20261211T143021Z
+DTSTAMP:20261212T143022Z
 DTSTART:20261210T023000Z
 DTEND:20261210T033000Z
 SUMMARY:Triple B Yoga: Gentle Yoga (Erin)
@@ -112,7 +79,7 @@ LOCATION:BRCA Hall, Lantern Room, 917 Centre Ave NE
 END:VEVENT
 BEGIN:VEVENT
 UID:gc:4364@bridgeland-events
-DTSTAMP:20261211T143021Z
+DTSTAMP:20261212T143022Z
 DTSTART:20261212T010000Z
 DTEND:20261212T050000Z
 SUMMARY:Community Pub Night
@@ -123,7 +90,7 @@ LOCATION:Renfrew Social Room, 811 Radford Rd NE
 END:VEVENT
 BEGIN:VEVENT
 UID:web:brca-seniorgames-1216@bridgeland-events
-DTSTAMP:20261211T143021Z
+DTSTAMP:20261212T143022Z
 DTSTART:20261216T200000Z
 DTEND:20261216T210000Z
 SUMMARY:Senior Games Day
@@ -133,7 +100,7 @@ LOCATION:BRCA Hall (upstairs Lantern room), 917 Centre Ave NE
 END:VEVENT
 BEGIN:VEVENT
 UID:fb:brcacalgary:seniors-qigong-1216@bridgeland-events
-DTSTAMP:20261211T143021Z
+DTSTAMP:20261212T143022Z
 DTSTART:20261216T213000Z
 DTEND:20261216T223000Z
 SUMMARY:Qigong with Kim (55+ class)
@@ -145,7 +112,7 @@ LOCATION:BRCA Hall (downstairs), 917 Centre Ave NE
 END:VEVENT
 BEGIN:VEVENT
 UID:fb:brcacalgary:tripleb-yoga-1216@bridgeland-events
-DTSTAMP:20261211T143021Z
+DTSTAMP:20261212T143022Z
 DTSTART:20261217T023000Z
 DTEND:20261217T033000Z
 SUMMARY:Triple B Yoga: Gentle Yoga (Erin)
@@ -156,8 +123,20 @@ DESCRIPTION:Gentle yoga with Erin, curvy yoga instructor; bring your mat
 LOCATION:BRCA Hall, Lantern Room, 917 Centre Ave NE
 END:VEVENT
 BEGIN:VEVENT
+UID:gc:5880@bridgeland-events
+DTSTAMP:20261212T143022Z
+DTSTART:20261218T183000Z
+DTEND:20261218T200000Z
+SUMMARY:Tiny Tots Co-op Playgroup
+DESCRIPTION:Drop-in co-op playgroup for toddlers and caregivers in the Re
+ nfrew community centre. | Area: renfrew | Source: Renfrew CA (getcommuna
+ l) | https://renfrew.getcommunal.com/parent_programs
+LOCATION:Renfrew Community Association - West Hall (Lower), 811 Radford R
+ d NE
+END:VEVENT
+BEGIN:VEVENT
 UID:gc:4875@bridgeland-events
-DTSTAMP:20261211T143021Z
+DTSTAMP:20261212T143022Z
 DTSTART:20261219T010000Z
 DTEND:20261219T050000Z
 SUMMARY:Community Pub Night - Christmas Sweater Night
@@ -168,7 +147,7 @@ LOCATION:Renfrew Community Association, 811 Radford Rd NE
 END:VEVENT
 BEGIN:VEVENT
 UID:gc:5322@bridgeland-events
-DTSTAMP:20261211T143021Z
+DTSTAMP:20261212T143022Z
 DTSTART:20261219T010000Z
 DTEND:20261219T030000Z
 SUMMARY:Community Holiday Pageant
@@ -179,7 +158,7 @@ LOCATION:Renfrew Community Association, 811 Radford Rd NE
 END:VEVENT
 BEGIN:VEVENT
 UID:gc:5325@bridgeland-events
-DTSTAMP:20261211T143021Z
+DTSTAMP:20261212T143022Z
 DTSTART:20261220T010000Z
 DTEND:20261220T070000Z
 SUMMARY:Live Music at the RCA Pub: T. Buckley
@@ -190,7 +169,7 @@ LOCATION:Renfrew Community Association, 811 Radford Rd NE
 END:VEVENT
 BEGIN:VEVENT
 UID:web:renfrew-sewcial-0108@bridgeland-events
-DTSTAMP:20261211T143021Z
+DTSTAMP:20261212T143022Z
 DTSTART:20270108T070000Z
 SUMMARY:Sewcial
 DESCRIPTION:Connect, sip and sew at the Renfrew Social Room. Time to be c
@@ -198,8 +177,32 @@ DESCRIPTION:Connect, sip and sew at the Renfrew Social Room. Time to be c
  s://www.renfrewyyc.ca/events
 END:VEVENT
 BEGIN:VEVENT
+UID:gc:5881@bridgeland-events
+DTSTAMP:20261212T143022Z
+DTSTART:20270108T183000Z
+DTEND:20270108T200000Z
+SUMMARY:Tiny Tots Co-op Playgroup
+DESCRIPTION:Drop-in co-op playgroup for toddlers and caregivers in the Re
+ nfrew community centre. | Area: renfrew | Source: Renfrew CA (getcommuna
+ l) | https://renfrew.getcommunal.com/parent_programs
+LOCATION:Renfrew Community Association - West Hall (Lower), 811 Radford R
+ d NE
+END:VEVENT
+BEGIN:VEVENT
+UID:gc:5882@bridgeland-events
+DTSTAMP:20261212T143022Z
+DTSTART:20270115T183000Z
+DTEND:20270115T200000Z
+SUMMARY:Tiny Tots Co-op Playgroup
+DESCRIPTION:Drop-in co-op playgroup for toddlers and caregivers in the Re
+ nfrew community centre. | Area: renfrew | Source: Renfrew CA (getcommuna
+ l) | https://renfrew.getcommunal.com/parent_programs
+LOCATION:Renfrew Community Association - West Hall (Lower), 811 Radford R
+ d NE
+END:VEVENT
+BEGIN:VEVENT
 UID:gc:5813@bridgeland-events
-DTSTAMP:20261211T143021Z
+DTSTAMP:20261212T143022Z
 DTSTART:20270116T010000Z
 DTEND:20270116T050000Z
 SUMMARY:Community Pub Night
@@ -210,7 +213,7 @@ LOCATION:Renfrew Social Room, 811 Radford Rd NE
 END:VEVENT
 BEGIN:VEVENT
 UID:web:renfrew-alphahouse-0120@bridgeland-events
-DTSTAMP:20261211T143021Z
+DTSTAMP:20261212T143022Z
 DTSTART:20270121T020000Z
 DTEND:20270121T040000Z
 SUMMARY:Community Conversation: Alpha House
@@ -220,7 +223,7 @@ DESCRIPTION:Community conversation on connecting with vulnerable communit
 END:VEVENT
 BEGIN:VEVENT
 UID:gc:5562@bridgeland-events
-DTSTAMP:20261211T143021Z
+DTSTAMP:20261212T143022Z
 DTSTART:20270121T020000Z
 DTEND:20270121T040000Z
 SUMMARY:Community Conversation: Alpha House
@@ -231,7 +234,7 @@ LOCATION:Renfrew Community Association, 811 Radford Rd NE
 END:VEVENT
 BEGIN:VEVENT
 UID:web:renfrew-packwalk-0121@bridgeland-events
-DTSTAMP:20261211T143021Z
+DTSTAMP:20261212T143022Z
 DTSTART:20270122T013000Z
 DTEND:20270122T033000Z
 SUMMARY:Pack Walk
@@ -243,7 +246,7 @@ LOCATION:Renfrew Community Association front lawn, 8 Ave side, 811 Radfor
 END:VEVENT
 BEGIN:VEVENT
 UID:gc:5472@bridgeland-events
-DTSTAMP:20261211T143021Z
+DTSTAMP:20261212T143022Z
 DTSTART:20270122T013000Z
 DTEND:20270122T033000Z
 SUMMARY:Pack Walk
@@ -254,7 +257,7 @@ LOCATION:Renfrew Community Association Front Lawn (8th Ave side)
 END:VEVENT
 BEGIN:VEVENT
 UID:web:renfrew-trivia-0122@bridgeland-events
-DTSTAMP:20261211T143021Z
+DTSTAMP:20261212T143022Z
 DTSTART:20270122T070000Z
 SUMMARY:Family Trivia Night
 DESCRIPTION:Family trivia night at the Renfrew Community Association. Tim
@@ -262,8 +265,20 @@ DESCRIPTION:Family trivia night at the Renfrew Community Association. Tim
  on | https://www.renfrewyyc.ca/events
 END:VEVENT
 BEGIN:VEVENT
+UID:gc:5883@bridgeland-events
+DTSTAMP:20261212T143022Z
+DTSTART:20270122T183000Z
+DTEND:20270122T200000Z
+SUMMARY:Tiny Tots Co-op Playgroup
+DESCRIPTION:Drop-in co-op playgroup for toddlers and caregivers in the Re
+ nfrew community centre. | Area: renfrew | Source: Renfrew CA (getcommuna
+ l) | https://renfrew.getcommunal.com/parent_programs
+LOCATION:Renfrew Community Association - West Hall (Lower), 811 Radford R
+ d NE
+END:VEVENT
+BEGIN:VEVENT
 UID:gc:5473@bridgeland-events
-DTSTAMP:20261211T143021Z
+DTSTAMP:20261212T143022Z
 DTSTART:20270123T010000Z
 DTEND:20270123T033000Z
 SUMMARY:Sewcial Club
@@ -274,7 +289,7 @@ LOCATION:Renfrew Community Association, 811 Radford Rd NE
 END:VEVENT
 BEGIN:VEVENT
 UID:gc:5691@bridgeland-events
-DTSTAMP:20261211T143021Z
+DTSTAMP:20261212T143022Z
 DTSTART:20270123T010000Z
 DTEND:20270123T040000Z
 SUMMARY:Family Trivia Night
@@ -285,7 +300,7 @@ LOCATION:Renfrew Community Association, 811 Radford Rd NE
 END:VEVENT
 BEGIN:VEVENT
 UID:gc:5814@bridgeland-events
-DTSTAMP:20261211T143021Z
+DTSTAMP:20261212T143022Z
 DTSTART:20270123T010000Z
 DTEND:20270123T050000Z
 SUMMARY:Community Pub Night
@@ -295,8 +310,20 @@ DESCRIPTION:Friday pub night at the Renfrew community centre basement soc
 LOCATION:Renfrew Social Room, 811 Radford Rd NE
 END:VEVENT
 BEGIN:VEVENT
+UID:gc:5884@bridgeland-events
+DTSTAMP:20261212T143022Z
+DTSTART:20270129T183000Z
+DTEND:20270129T200000Z
+SUMMARY:Tiny Tots Co-op Playgroup
+DESCRIPTION:Drop-in co-op playgroup for toddlers and caregivers in the Re
+ nfrew community centre. | Area: renfrew | Source: Renfrew CA (getcommuna
+ l) | https://renfrew.getcommunal.com/parent_programs
+LOCATION:Renfrew Community Association - West Hall (Lower), 811 Radford R
+ d NE
+END:VEVENT
+BEGIN:VEVENT
 UID:web:renfrew-jellybean-0129@bridgeland-events
-DTSTAMP:20261211T143021Z
+DTSTAMP:20261212T143022Z
 DTSTART:20270130T010000Z
 DTEND:20270130T040000Z
 SUMMARY:Jellybean Dance
@@ -307,7 +334,7 @@ DESCRIPTION:Family dance with music, prizes and concession; pub open all
 END:VEVENT
 BEGIN:VEVENT
 UID:gc:5815@bridgeland-events
-DTSTAMP:20261211T143021Z
+DTSTAMP:20261212T143022Z
 DTSTART:20270130T010000Z
 DTEND:20270130T050000Z
 SUMMARY:Community Pub Night
@@ -318,7 +345,7 @@ LOCATION:Renfrew Social Room, 811 Radford Rd NE
 END:VEVENT
 BEGIN:VEVENT
 UID:gc:5816@bridgeland-events
-DTSTAMP:20261211T143021Z
+DTSTAMP:20261212T143022Z
 DTSTART:20270206T010000Z
 DTEND:20270206T050000Z
 SUMMARY:Community Pub Night
