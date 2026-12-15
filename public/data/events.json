@@ -1,67 +1,16 @@
 {
  "version": 1,
- "generatedAt": "2026-12-12T07:30:22-07:00",
- "scannedAt": "2026-12-12T07:30:22-07:00",
+ "generatedAt": "2026-12-15T07:30:23-07:00",
+ "scannedAt": "2026-12-15T07:30:23-07:00",
  "window": {
-  "from": "2026-12-06",
-  "to": "2027-02-05"
+  "from": "2026-12-08",
+  "to": "2027-02-12"
  },
  "counts": {
-  "total": 31,
-  "new": 5
+  "total": 32,
+  "new": 3
  },
  "events": [
-  {
-   "id": "web:brca-holidaymarket-1206",
-   "title": "Bridgeland Riverside Farmers Market \u2014 Holiday Market",
-   "start": "2026-12-06T11:00:00-07:00",
-   "end": "2026-12-06T16:00:00-07:00",
-   "allDay": false,
-   "neighborhood": "bridgeland",
-   "category": "market",
-   "venue": {
-    "name": "BRCA Hall",
-    "address": "917 Centre Ave NE"
-   },
-   "description": "Indoor holiday edition of the farmers market with local vendors.",
-   "source": {
-    "kind": "community-site",
-    "name": "Bridgeland-Riverside CA",
-    "url": "https://brcacalgary.org/"
-   },
-   "firstSeen": "2026-10-19T08:02:29-06:00",
-   "status": "upcoming",
-   "timezone": "America/Edmonton",
-   "lastSeen": "2026-12-02T07:30:18-07:00"
-  },
-  {
-   "id": "fb:brcacalgary:seniors-yoga-1207",
-   "title": "Beginner Yoga with Vlada (55+ class)",
-   "start": "2026-12-07T10:00:00-07:00",
-   "end": "2026-12-07T11:00:00-07:00",
-   "allDay": false,
-   "neighborhood": "bridgeland",
-   "category": "class",
-   "venue": {
-    "name": "BRCA Hall (downstairs)",
-    "address": "917 Centre Ave NE"
-   },
-   "cost": "$90 for the series",
-   "description": "Beginner yoga class for seniors, Mondays 10-11am, Nov 2 to Dec 7; class size limited to 20, register at brcacalgary.org.",
-   "source": {
-    "kind": "facebook-page",
-    "name": "Bridgeland-Riverside Community Association",
-    "url": "https://www.facebook.com/BRCACalgary/"
-   },
-   "recurrence": {
-    "label": "Mondays, Nov 2 - Dec 7",
-    "seriesId": "brca-seniors-exercise"
-   },
-   "firstSeen": "2026-11-03T08:02:53-06:00",
-   "status": "upcoming",
-   "timezone": "America/Edmonton",
-   "lastSeen": "2026-11-03T07:30:09-07:00"
-  },
   {
    "id": "fb:brcacalgary:seniors-strengthbegin-1208",
    "title": "Beginner Strength Training with Kim (55+ class)",
@@ -425,6 +374,33 @@
    }
   },
   {
+   "id": "gc:5812",
+   "title": "Community Pub Night",
+   "start": "2027-01-08T18:00:00-07:00",
+   "end": "2027-01-08T22:00:00-07:00",
+   "allDay": false,
+   "neighborhood": "renfrew",
+   "category": "food-drink",
+   "venue": {
+    "name": "Renfrew Social Room",
+    "address": "811 Radford Rd NE"
+   },
+   "description": "Friday pub night at the Renfrew community centre basement social room.",
+   "source": {
+    "kind": "community-site",
+    "name": "Renfrew CA (getcommunal)",
+    "url": "https://renfrew.getcommunal.com/parent_programs"
+   },
+   "recurrence": {
+    "label": "every Friday",
+    "seriesId": "renfrew-pub-night"
+   },
+   "firstSeen": "2026-12-15T08:05:00-07:00",
+   "status": "upcoming",
+   "timezone": "America/Edmonton",
+   "lastSeen": "2026-12-15T07:30:23-07:00"
+  },
+  {
    "id": "gc:5882",
    "title": "Tiny Tots Co-op Playgroup",
    "start": "2027-01-15T11:30:00-07:00",
@@ -784,6 +760,56 @@
    "status": "upcoming",
    "timezone": "America/Edmonton",
    "lastSeen": "2026-12-10T07:30:21-07:00"
+  },
+  {
+   "id": "gc:5876",
+   "title": "Adult Night at the Renfrew Community Association",
+   "start": "2027-02-05T18:00:00-07:00",
+   "end": "2027-02-05T23:00:00-07:00",
+   "allDay": false,
+   "neighborhood": "renfrew",
+   "category": "social",
+   "venue": {
+    "name": "Renfrew Community Association",
+    "address": "811 Radford Rd NE"
+   },
+   "description": "Interactive games night for adults in the RCA lower level; doors 6pm, game starts 7:30pm, pub drinks.",
+   "source": {
+    "kind": "community-site",
+    "name": "Renfrew CA (getcommunal)",
+    "url": "https://renfrew.getcommunal.com/parent_programs"
+   },
+   "firstSeen": "2026-12-15T08:05:00-07:00",
+   "status": "upcoming",
+   "timezone": "America/Edmonton",
+   "lastSeen": "2026-12-15T07:30:23-07:00"
+  },
+  {
+   "id": "gc:5817",
+   "title": "Community Pub Night",
+   "start": "2027-02-12T18:00:00-07:00",
+   "end": "2027-02-12T22:00:00-07:00",
+   "allDay": false,
+   "neighborhood": "renfrew",
+   "category": "food-drink",
+   "venue": {
+    "name": "Renfrew Social Room",
+    "address": "811 Radford Rd NE"
+   },
+   "description": "Friday pub night at the Renfrew community centre basement social room.",
+   "source": {
+    "kind": "community-site",
+    "name": "Renfrew CA (getcommunal)",
+    "url": "https://renfrew.getcommunal.com/parent_programs"
+   },
+   "recurrence": {
+    "label": "every Friday",
+    "seriesId": "renfrew-pub-night"
+   },
+   "firstSeen": "2026-12-15T08:05:00-07:00",
+   "status": "upcoming",
+   "timezone": "America/Edmonton",
+   "lastSeen": "2026-12-15T07:30:23-07:00"
   }
  ]
 }

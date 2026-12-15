@@ -74,6 +74,34 @@
    "name": "BRCA Hall (downstairs)"
   }
  },
+ "fb:brcacalgary:seniors-yoga-1207": {
+  "allDay": false,
+  "category": "class",
+  "cost": "$90 for the series",
+  "description": "Beginner yoga class for seniors, Mondays 10-11am, Nov 2 to Dec 7; class size limited to 20, register at brcacalgary.org.",
+  "end": "2026-12-07T11:00:00-07:00",
+  "firstSeen": "2026-11-03T08:02:53-06:00",
+  "id": "fb:brcacalgary:seniors-yoga-1207",
+  "lastSeen": "2026-11-03T07:30:09-07:00",
+  "neighborhood": "bridgeland",
+  "recurrence": {
+   "label": "Mondays, Nov 2 - Dec 7",
+   "seriesId": "brca-seniors-exercise"
+  },
+  "source": {
+   "kind": "facebook-page",
+   "name": "Bridgeland-Riverside Community Association",
+   "url": "https://www.facebook.com/BRCACalgary/"
+  },
+  "start": "2026-12-07T10:00:00-07:00",
+  "status": "upcoming",
+  "timezone": "America/Edmonton",
+  "title": "Beginner Yoga with Vlada (55+ class)",
+  "venue": {
+   "address": "917 Centre Ave NE",
+   "name": "BRCA Hall (downstairs)"
+  }
+ },
  "fb:brcacalgary:tripleb-yoga-1202": {
   "allDay": false,
   "category": "class",
@@ -154,6 +182,29 @@
   "venue": {
    "address": "811 Radford Rd NE",
    "name": "Renfrew Community Association - West Hall (Lower)"
+  }
+ },
+ "web:brca-holidaymarket-1206": {
+  "allDay": false,
+  "category": "market",
+  "description": "Indoor holiday edition of the farmers market with local vendors.",
+  "end": "2026-12-06T16:00:00-07:00",
+  "firstSeen": "2026-10-19T08:02:29-06:00",
+  "id": "web:brca-holidaymarket-1206",
+  "lastSeen": "2026-12-02T07:30:18-07:00",
+  "neighborhood": "bridgeland",
+  "source": {
+   "kind": "community-site",
+   "name": "Bridgeland-Riverside CA",
+   "url": "https://brcacalgary.org/"
+  },
+  "start": "2026-12-06T11:00:00-07:00",
+  "status": "upcoming",
+  "timezone": "America/Edmonton",
+  "title": "Bridgeland Riverside Farmers Market \u2014 Holiday Market",
+  "venue": {
+   "address": "917 Centre Ave NE",
+   "name": "BRCA Hall"
   }
  },
  "web:brca-seniorgames-1202": {
