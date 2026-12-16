@@ -74,6 +74,34 @@
    "name": "BRCA Hall (downstairs)"
   }
  },
+ "fb:brcacalgary:seniors-strengthbegin-1208": {
+  "allDay": false,
+  "category": "class",
+  "cost": "$90 for the series",
+  "description": "Beginner strength training for seniors, Tuesdays 2:30-3:30pm, Nov 3 to Dec 8; register at brcacalgary.org.",
+  "end": "2026-12-08T15:30:00-07:00",
+  "firstSeen": "2026-11-03T08:02:53-06:00",
+  "id": "fb:brcacalgary:seniors-strengthbegin-1208",
+  "lastSeen": "2026-11-03T07:30:09-07:00",
+  "neighborhood": "bridgeland",
+  "recurrence": {
+   "label": "Tuesdays, Nov 3 - Dec 8",
+   "seriesId": "brca-seniors-exercise"
+  },
+  "source": {
+   "kind": "facebook-page",
+   "name": "Bridgeland-Riverside Community Association",
+   "url": "https://www.facebook.com/BRCACalgary/"
+  },
+  "start": "2026-12-08T14:30:00-07:00",
+  "status": "upcoming",
+  "timezone": "America/Edmonton",
+  "title": "Beginner Strength Training with Kim (55+ class)",
+  "venue": {
+   "address": "917 Centre Ave NE",
+   "name": "BRCA Hall (downstairs)"
+  }
+ },
  "fb:brcacalgary:seniors-yoga-1207": {
   "allDay": false,
   "category": "class",

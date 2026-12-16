@@ -1,44 +1,16 @@
 {
  "version": 1,
- "generatedAt": "2026-12-15T09:30:23-07:00",
- "scannedAt": "2026-12-15T09:30:23-07:00",
+ "generatedAt": "2026-12-16T07:30:23-07:00",
+ "scannedAt": "2026-12-16T07:30:23-07:00",
  "window": {
-  "from": "2026-12-08",
-  "to": "2027-02-12"
+  "from": "2026-12-09",
+  "to": "2027-02-17"
  },
  "counts": {
-  "total": 32,
-  "new": 2
+  "total": 35,
+  "new": 4
  },
  "events": [
-  {
-   "id": "fb:brcacalgary:seniors-strengthbegin-1208",
-   "title": "Beginner Strength Training with Kim (55+ class)",
-   "start": "2026-12-08T14:30:00-07:00",
-   "end": "2026-12-08T15:30:00-07:00",
-   "allDay": false,
-   "neighborhood": "bridgeland",
-   "category": "class",
-   "venue": {
-    "name": "BRCA Hall (downstairs)",
-    "address": "917 Centre Ave NE"
-   },
-   "cost": "$90 for the series",
-   "description": "Beginner strength training for seniors, Tuesdays 2:30-3:30pm, Nov 3 to Dec 8; register at brcacalgary.org.",
-   "source": {
-    "kind": "facebook-page",
-    "name": "Bridgeland-Riverside Community Association",
-    "url": "https://www.facebook.com/BRCACalgary/"
-   },
-   "recurrence": {
-    "label": "Tuesdays, Nov 3 - Dec 8",
-    "seriesId": "brca-seniors-exercise"
-   },
-   "firstSeen": "2026-11-03T08:02:53-06:00",
-   "status": "upcoming",
-   "timezone": "America/Edmonton",
-   "lastSeen": "2026-11-03T07:30:09-07:00"
-  },
   {
    "id": "fb:brcacalgary:seniors-qigong-1209",
    "title": "Qigong with Kim (55+ class)",
@@ -329,6 +301,33 @@
    "lastSeen": "2026-11-29T07:30:17-07:00"
   },
   {
+   "id": "web:brca-seniorgames-0106",
+   "title": "Senior Games Day",
+   "start": "2027-01-06T13:00:00-07:00",
+   "end": "2027-01-06T14:00:00-07:00",
+   "allDay": false,
+   "neighborhood": "bridgeland",
+   "category": "social",
+   "venue": {
+    "name": "BRCA Hall (upstairs Lantern room)",
+    "address": "917 Centre Ave NE"
+   },
+   "description": "Drop-in games afternoon for seniors.",
+   "source": {
+    "kind": "community-site",
+    "name": "Bridgeland-Riverside CA",
+    "url": "https://brcacalgary.org/"
+   },
+   "recurrence": {
+    "label": "alternate Wednesdays",
+    "seriesId": "brca-senior-games"
+   },
+   "firstSeen": "2026-12-16T07:03:41-07:00",
+   "status": "upcoming",
+   "timezone": "America/Edmonton",
+   "lastSeen": "2026-12-16T07:30:23-07:00"
+  },
+  {
    "id": "web:renfrew-sewcial-0108",
    "title": "Sewcial",
    "start": "2027-01-08T00:00:00-07:00",
@@ -453,6 +452,33 @@
    "status": "upcoming",
    "timezone": "America/Edmonton",
    "lastSeen": "2026-12-10T07:30:21-07:00"
+  },
+  {
+   "id": "web:brca-seniorgames-0120",
+   "title": "Senior Games Day",
+   "start": "2027-01-20T13:00:00-07:00",
+   "end": "2027-01-20T14:00:00-07:00",
+   "allDay": false,
+   "neighborhood": "bridgeland",
+   "category": "social",
+   "venue": {
+    "name": "BRCA Hall (upstairs Lantern room)",
+    "address": "917 Centre Ave NE"
+   },
+   "description": "Drop-in games afternoon for seniors.",
+   "source": {
+    "kind": "community-site",
+    "name": "Bridgeland-Riverside CA",
+    "url": "https://brcacalgary.org/"
+   },
+   "recurrence": {
+    "label": "alternate Wednesdays",
+    "seriesId": "brca-senior-games"
+   },
+   "firstSeen": "2026-12-16T07:03:41-07:00",
+   "status": "upcoming",
+   "timezone": "America/Edmonton",
+   "lastSeen": "2026-12-16T07:30:23-07:00"
   },
   {
    "id": "web:renfrew-alphahouse-0120",
@@ -735,6 +761,33 @@
    "lastSeen": "2026-12-10T07:30:21-07:00"
   },
   {
+   "id": "web:brca-seniorgames-0203",
+   "title": "Senior Games Day",
+   "start": "2027-02-03T13:00:00-07:00",
+   "end": "2027-02-03T14:00:00-07:00",
+   "allDay": false,
+   "neighborhood": "bridgeland",
+   "category": "social",
+   "venue": {
+    "name": "BRCA Hall (upstairs Lantern room)",
+    "address": "917 Centre Ave NE"
+   },
+   "description": "Drop-in games afternoon for seniors.",
+   "source": {
+    "kind": "community-site",
+    "name": "Bridgeland-Riverside CA",
+    "url": "https://brcacalgary.org/"
+   },
+   "recurrence": {
+    "label": "alternate Wednesdays",
+    "seriesId": "brca-senior-games"
+   },
+   "firstSeen": "2026-12-16T07:03:41-07:00",
+   "status": "upcoming",
+   "timezone": "America/Edmonton",
+   "lastSeen": "2026-12-16T07:30:23-07:00"
+  },
+  {
    "id": "gc:5816",
    "title": "Community Pub Night",
    "start": "2027-02-05T18:00:00-07:00",
@@ -810,6 +863,33 @@
    "status": "upcoming",
    "timezone": "America/Edmonton",
    "lastSeen": "2026-12-15T07:30:23-07:00"
+  },
+  {
+   "id": "web:brca-seniorgames-0217",
+   "title": "Senior Games Day",
+   "start": "2027-02-17T13:00:00-07:00",
+   "end": "2027-02-17T14:00:00-07:00",
+   "allDay": false,
+   "neighborhood": "bridgeland",
+   "category": "social",
+   "venue": {
+    "name": "BRCA Hall (upstairs Lantern room)",
+    "address": "917 Centre Ave NE"
+   },
+   "description": "Drop-in games afternoon for seniors.",
+   "source": {
+    "kind": "community-site",
+    "name": "Bridgeland-Riverside CA",
+    "url": "https://brcacalgary.org/"
+   },
+   "recurrence": {
+    "label": "alternate Wednesdays",
+    "seriesId": "brca-senior-games"
+   },
+   "firstSeen": "2026-12-16T07:03:41-07:00",
+   "status": "upcoming",
+   "timezone": "America/Edmonton",
+   "lastSeen": "2026-12-16T07:30:23-07:00"
   }
  ]
 }
