@@ -18,6 +18,29 @@
   "timezone": "America/Edmonton",
   "title": "Bricks and Brews Lego Fun"
  },
+ "fb:6347923513:10166093919253514": {
+  "allDay": false,
+  "category": "class",
+  "description": "Adult holiday printmaking workshop: draw your image, carve your design, print cards. Ages 16+.",
+  "end": "2026-12-09T21:30:00-07:00",
+  "firstSeen": "2026-11-11T07:05:00-07:00",
+  "id": "fb:6347923513:10166093919253514",
+  "lastSeen": "2026-11-11T07:03:18-07:00",
+  "neighborhood": "bridgeland",
+  "source": {
+   "kind": "facebook-group",
+   "name": "Bridgeland/Riverside",
+   "url": "https://www.facebook.com/groups/6347923513/posts/10166093919253514/"
+  },
+  "start": "2026-12-09T18:30:00-07:00",
+  "status": "upcoming",
+  "timezone": "America/Edmonton",
+  "title": "Holiday Printmaking Workshop (Bridgeland Art Camp, adults)",
+  "venue": {
+   "address": "917 Centre Ave NE, Calgary",
+   "name": "Bridgeland Riverside Community Association (BRCA Hall)"
+  }
+ },
  "fb:brcacalgary:seniors-qigong-1202": {
   "allDay": false,
   "category": "class",
@@ -38,6 +61,34 @@
    "url": "https://www.facebook.com/BRCACalgary/"
   },
   "start": "2026-12-02T14:30:00-07:00",
+  "status": "upcoming",
+  "timezone": "America/Edmonton",
+  "title": "Qigong with Kim (55+ class)",
+  "venue": {
+   "address": "917 Centre Ave NE",
+   "name": "BRCA Hall (downstairs)"
+  }
+ },
+ "fb:brcacalgary:seniors-qigong-1209": {
+  "allDay": false,
+  "category": "class",
+  "cost": "$90 for the series",
+  "description": "Qigong class for seniors, Wednesdays 2:30-3:30pm, Nov 4 to Dec 16 (no class Nov 11); register at brcacalgary.org.",
+  "end": "2026-12-09T15:30:00-07:00",
+  "firstSeen": "2026-11-03T08:02:53-06:00",
+  "id": "fb:brcacalgary:seniors-qigong-1209",
+  "lastSeen": "2026-11-03T07:30:09-07:00",
+  "neighborhood": "bridgeland",
+  "recurrence": {
+   "label": "Wednesdays, Nov 4 - Dec 16",
+   "seriesId": "brca-seniors-exercise"
+  },
+  "source": {
+   "kind": "facebook-page",
+   "name": "Bridgeland-Riverside Community Association",
+   "url": "https://www.facebook.com/BRCACalgary/"
+  },
+  "start": "2026-12-09T14:30:00-07:00",
   "status": "upcoming",
   "timezone": "America/Edmonton",
   "title": "Qigong with Kim (55+ class)",
@@ -150,6 +201,34 @@
    "url": "https://www.facebook.com/BRCACalgary/"
   },
   "start": "2026-12-02T19:30:00-07:00",
+  "status": "upcoming",
+  "timezone": "America/Edmonton",
+  "title": "Triple B Yoga: Gentle Yoga (Erin)",
+  "venue": {
+   "address": "917 Centre Ave NE",
+   "name": "BRCA Hall, Lantern Room"
+  }
+ },
+ "fb:brcacalgary:tripleb-yoga-1209": {
+  "allDay": false,
+  "category": "class",
+  "cost": "$20 drop-in / $18 per class with a package",
+  "description": "Gentle yoga with Erin, curvy yoga instructor; bring your mat and any props. Call or text 403-608-4564 to register.",
+  "end": "2026-12-09T20:30:00-07:00",
+  "firstSeen": "2026-11-10T07:02:56-07:00",
+  "id": "fb:brcacalgary:tripleb-yoga-1209",
+  "lastSeen": "2026-11-10T07:30:11-07:00",
+  "neighborhood": "bridgeland",
+  "recurrence": {
+   "label": "Wednesdays, 7:30pm",
+   "seriesId": "brca-tripleb-yoga"
+  },
+  "source": {
+   "kind": "facebook-page",
+   "name": "Bridgeland-Riverside Community Association",
+   "url": "https://www.facebook.com/BRCACalgary/"
+  },
+  "start": "2026-12-09T19:30:00-07:00",
   "status": "upcoming",
   "timezone": "America/Edmonton",
   "title": "Triple B Yoga: Gentle Yoga (Erin)",
