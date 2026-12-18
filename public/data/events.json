@@ -1,14 +1,14 @@
 {
  "version": 1,
- "generatedAt": "2026-12-17T07:30:23-07:00",
- "scannedAt": "2026-12-17T07:30:23-07:00",
+ "generatedAt": "2026-12-18T07:30:23-07:00",
+ "scannedAt": "2026-12-18T07:30:23-07:00",
  "window": {
   "from": "2026-12-11",
   "to": "2027-02-17"
  },
  "counts": {
-  "total": 32,
-  "new": 0
+  "total": 33,
+  "new": 1
  },
  "events": [
   {
@@ -197,6 +197,29 @@
     "name": "Renfrew Community Association",
     "address": "811 Radford Rd NE"
    }
+  },
+  {
+   "id": "fb:brcacalgary:swim-with-councillor-1219",
+   "title": "Swim with the Councillor \u2014 Pool Party",
+   "start": "2026-12-19T14:00:00-07:00",
+   "end": "2026-12-19T15:30:00-07:00",
+   "allDay": false,
+   "timezone": "America/Edmonton",
+   "neighborhood": "both",
+   "category": "family",
+   "venue": {
+    "name": "Inglewood Pool",
+    "address": "1527 17 Ave SE"
+   },
+   "description": "Family-friendly swim and activities hosted by Councillor Harrison Clark and the Ward 9 team, showing support for Inglewood Pool.",
+   "source": {
+    "kind": "facebook-page",
+    "name": "Bridgeland-Riverside Community Association",
+    "url": "https://www.facebook.com/BRCACalgary/"
+   },
+   "firstSeen": "2026-12-18T07:45:00-07:00",
+   "lastSeen": "2026-12-18T07:30:23-07:00",
+   "status": "upcoming"
   },
   {
    "id": "gc:5325",
