@@ -264,6 +264,33 @@
    "name": "Renfrew Social Room"
   }
  },
+ "gc:4364": {
+  "allDay": false,
+  "category": "food-drink",
+  "description": "Volunteer-run neighbourhood pub in the community centre basement; members and guests.",
+  "end": "2026-12-11T22:00:00-07:00",
+  "firstSeen": "2026-10-16T08:15:00-06:00",
+  "id": "gc:4364",
+  "lastSeen": "2026-12-02T07:30:18-07:00",
+  "neighborhood": "renfrew",
+  "recurrence": {
+   "label": "Fridays",
+   "seriesId": "renfrew-pub-night"
+  },
+  "source": {
+   "kind": "community-site",
+   "name": "Renfrew CA (getcommunal)",
+   "url": "https://renfrew.getcommunal.com/parent_programs"
+  },
+  "start": "2026-12-11T18:00:00-07:00",
+  "status": "upcoming",
+  "timezone": "America/Edmonton",
+  "title": "Community Pub Night",
+  "venue": {
+   "address": "811 Radford Rd NE",
+   "name": "Renfrew Social Room"
+  }
+ },
  "gc:5567": {
   "allDay": false,
   "category": "family",

@@ -1,43 +1,16 @@
 {
  "version": 1,
- "generatedAt": "2026-12-18T07:30:23-07:00",
- "scannedAt": "2026-12-18T07:30:23-07:00",
+ "generatedAt": "2026-12-19T07:30:24-07:00",
+ "scannedAt": "2026-12-19T07:30:24-07:00",
  "window": {
-  "from": "2026-12-11",
-  "to": "2027-02-17"
+  "from": "2026-12-16",
+  "to": "2027-02-18"
  },
  "counts": {
   "total": 33,
   "new": 1
  },
  "events": [
-  {
-   "id": "gc:4364",
-   "title": "Community Pub Night",
-   "start": "2026-12-11T18:00:00-07:00",
-   "end": "2026-12-11T22:00:00-07:00",
-   "allDay": false,
-   "timezone": "America/Edmonton",
-   "neighborhood": "renfrew",
-   "category": "food-drink",
-   "source": {
-    "kind": "community-site",
-    "name": "Renfrew CA (getcommunal)",
-    "url": "https://renfrew.getcommunal.com/parent_programs"
-   },
-   "description": "Volunteer-run neighbourhood pub in the community centre basement; members and guests.",
-   "firstSeen": "2026-10-16T08:15:00-06:00",
-   "lastSeen": "2026-12-02T07:30:18-07:00",
-   "status": "upcoming",
-   "venue": {
-    "name": "Renfrew Social Room",
-    "address": "811 Radford Rd NE"
-   },
-   "recurrence": {
-    "label": "Fridays",
-    "seriesId": "renfrew-pub-night"
-   }
-  },
   {
    "id": "web:brca-seniorgames-1216",
    "title": "Senior Games Day",
@@ -834,6 +807,28 @@
    "status": "upcoming",
    "timezone": "America/Edmonton",
    "lastSeen": "2026-12-16T07:30:23-07:00"
+  },
+  {
+   "id": "gc:5749",
+   "title": "Pack Walk",
+   "start": "2027-02-18T18:30:00-07:00",
+   "end": "2027-02-18T20:30:00-07:00",
+   "allDay": false,
+   "neighborhood": "renfrew",
+   "category": "outdoors",
+   "description": "Neighbourhood dog walk meeting on the Renfrew front lawn.",
+   "source": {
+    "kind": "community-site",
+    "name": "Renfrew Community Association (getcommunal)",
+    "url": "https://renfrew.getcommunal.com/parent_programs"
+   },
+   "firstSeen": "2026-12-19T08:05:00-07:00",
+   "status": "upcoming",
+   "venue": {
+    "name": "Renfrew Community Association Front Lawn (8th Ave side)"
+   },
+   "timezone": "America/Edmonton",
+   "lastSeen": "2026-12-19T07:30:24-07:00"
   }
  ]
 }
