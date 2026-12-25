@@ -1,14 +1,14 @@
 {
  "version": 1,
- "generatedAt": "2026-12-24T09:30:26-07:00",
- "scannedAt": "2026-12-24T09:30:26-07:00",
+ "generatedAt": "2026-12-25T07:30:26-07:00",
+ "scannedAt": "2026-12-25T07:30:26-07:00",
  "window": {
   "from": "2026-12-18",
-  "to": "2027-02-19"
+  "to": "2027-02-23"
  },
  "counts": {
-  "total": 32,
-  "new": 3
+  "total": 34,
+  "new": 2
  },
  "events": [
   {
@@ -234,6 +234,30 @@
    "lastSeen": "2026-12-15T07:30:23-07:00"
   },
   {
+   "id": "gc:5473",
+   "title": "Sewcial Club",
+   "start": "2027-01-08T18:00:00-07:00",
+   "end": "2027-01-08T20:30:00-07:00",
+   "allDay": false,
+   "timezone": "America/Edmonton",
+   "neighborhood": "renfrew",
+   "category": "class",
+   "source": {
+    "kind": "community-site",
+    "name": "Renfrew Community Association (getcommunal)",
+    "url": "https://renfrew.getcommunal.com/parent_programs"
+   },
+   "cost": "",
+   "description": "Social sewing and crafting evening at the Renfrew CA.",
+   "venue": {
+    "name": "Renfrew Community Association",
+    "address": "811 Radford Rd NE"
+   },
+   "firstSeen": "2026-11-21T07:05:00-07:00",
+   "lastSeen": "2026-12-25T07:30:26-07:00",
+   "status": "upcoming"
+  },
+  {
    "id": "gc:5882",
    "title": "Tiny Tots Co-op Playgroup",
    "start": "2027-01-15T11:30:00-07:00",
@@ -447,30 +471,6 @@
    }
   },
   {
-   "id": "gc:5473",
-   "title": "Sewcial Club",
-   "start": "2027-01-22T18:00:00-07:00",
-   "end": "2027-01-22T20:30:00-07:00",
-   "allDay": false,
-   "timezone": "America/Edmonton",
-   "neighborhood": "renfrew",
-   "category": "class",
-   "source": {
-    "kind": "community-site",
-    "name": "Renfrew Community Association (getcommunal)",
-    "url": "https://renfrew.getcommunal.com/parent_programs"
-   },
-   "cost": "",
-   "description": "Social sewing and crafting evening at the Renfrew CA.",
-   "venue": {
-    "name": "Renfrew Community Association",
-    "address": "811 Radford Rd NE"
-   },
-   "firstSeen": "2026-11-21T07:05:00-07:00",
-   "lastSeen": "2026-11-29T09:30:18-07:00",
-   "status": "upcoming"
-  },
-  {
    "id": "gc:5691",
    "title": "Family Trivia Night",
    "start": "2027-01-22T18:00:00-07:00",
@@ -519,6 +519,29 @@
    "status": "upcoming",
    "timezone": "America/Edmonton",
    "lastSeen": "2026-12-10T07:30:21-07:00"
+  },
+  {
+   "id": "gc:6104",
+   "title": "RCA Board Meeting",
+   "start": "2027-01-26T18:30:00-07:00",
+   "end": "2027-01-26T20:00:00-07:00",
+   "allDay": false,
+   "timezone": "America/Edmonton",
+   "neighborhood": "renfrew",
+   "category": "civic",
+   "venue": {
+    "name": "Renfrew Community Association - Main Hall",
+    "address": "811 Radford Rd NE"
+   },
+   "description": "Regular RCA board meeting; the public and members may attend to observe or speak (written submission to president@renfrewyyc.ca to speak).",
+   "source": {
+    "kind": "community-site",
+    "name": "Renfrew Community Association (getcommunal)",
+    "url": "https://renfrew.getcommunal.com/parent_programs"
+   },
+   "firstSeen": "2026-12-25T08:05:00-07:00",
+   "lastSeen": "2026-12-25T07:30:26-07:00",
+   "status": "upcoming"
   },
   {
    "id": "gc:5884",
@@ -795,6 +818,29 @@
    },
    "firstSeen": "2026-12-20T08:05:00-07:00",
    "lastSeen": "2026-12-20T07:30:24-07:00",
+   "status": "upcoming"
+  },
+  {
+   "id": "gc:6105",
+   "title": "RCA Board Meeting",
+   "start": "2027-02-23T18:30:00-07:00",
+   "end": "2027-02-23T20:00:00-07:00",
+   "allDay": false,
+   "timezone": "America/Edmonton",
+   "neighborhood": "renfrew",
+   "category": "civic",
+   "venue": {
+    "name": "Renfrew Community Association - Main Hall",
+    "address": "811 Radford Rd NE"
+   },
+   "description": "Regular RCA board meeting; the public and members may attend to observe or speak (written submission to president@renfrewyyc.ca to speak).",
+   "source": {
+    "kind": "community-site",
+    "name": "Renfrew Community Association (getcommunal)",
+    "url": "https://renfrew.getcommunal.com/parent_programs"
+   },
+   "firstSeen": "2026-12-25T08:05:00-07:00",
+   "lastSeen": "2026-12-25T07:30:26-07:00",
    "status": "upcoming"
   }
  ]
