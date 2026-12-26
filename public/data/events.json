@@ -1,93 +1,16 @@
 {
  "version": 1,
- "generatedAt": "2026-12-25T07:30:26-07:00",
- "scannedAt": "2026-12-25T07:30:26-07:00",
+ "generatedAt": "2026-12-26T07:30:26-07:00",
+ "scannedAt": "2026-12-26T07:30:26-07:00",
  "window": {
-  "from": "2026-12-18",
+  "from": "2026-12-19",
   "to": "2027-02-23"
  },
  "counts": {
-  "total": 34,
-  "new": 2
+  "total": 32,
+  "new": 1
  },
  "events": [
-  {
-   "id": "gc:5880",
-   "title": "Tiny Tots Co-op Playgroup",
-   "start": "2026-12-18T11:30:00-07:00",
-   "end": "2026-12-18T13:00:00-07:00",
-   "allDay": false,
-   "timezone": "America/Edmonton",
-   "neighborhood": "renfrew",
-   "category": "family",
-   "source": {
-    "kind": "community-site",
-    "name": "Renfrew CA (getcommunal)",
-    "url": "https://renfrew.getcommunal.com/parent_programs"
-   },
-   "description": "Drop-in co-op playgroup for toddlers and caregivers in the Renfrew community centre.",
-   "firstSeen": "2026-12-12T07:03:18-07:00",
-   "lastSeen": "2026-12-12T07:30:22-07:00",
-   "status": "upcoming",
-   "venue": {
-    "name": "Renfrew Community Association - West Hall (Lower)",
-    "address": "811 Radford Rd NE"
-   },
-   "recurrence": {
-    "label": "Fridays",
-    "seriesId": "renfrew-tiny-tots"
-   }
-  },
-  {
-   "id": "gc:4875",
-   "title": "Community Pub Night - Christmas Sweater Night",
-   "start": "2026-12-18T18:00:00-07:00",
-   "end": "2026-12-18T22:00:00-07:00",
-   "allDay": false,
-   "timezone": "America/Edmonton",
-   "neighborhood": "renfrew",
-   "category": "social",
-   "source": {
-    "kind": "community-site",
-    "name": "Renfrew Community Association (getcommunal)",
-    "url": "https://renfrew.getcommunal.com/parent_programs"
-   },
-   "description": "Christmas-sweater pub night in the Renfrew Social Room.",
-   "firstSeen": "2026-10-16T08:15:00-06:00",
-   "lastSeen": "2026-11-29T09:30:18-07:00",
-   "status": "upcoming",
-   "venue": {
-    "name": "Renfrew Community Association",
-    "address": "811 Radford Rd NE"
-   },
-   "recurrence": {
-    "label": "every Friday",
-    "seriesId": "renfrew-pub-night"
-   }
-  },
-  {
-   "id": "gc:5322",
-   "title": "Community Holiday Pageant",
-   "start": "2026-12-18T18:00:00-07:00",
-   "end": "2026-12-18T20:00:00-07:00",
-   "allDay": false,
-   "neighborhood": "renfrew",
-   "category": "family",
-   "description": "Holiday pageant at the Renfrew Community Association.",
-   "source": {
-    "kind": "community-site",
-    "name": "Renfrew Community Association (getcommunal)",
-    "url": "https://renfrew.getcommunal.com/parent_programs"
-   },
-   "firstSeen": "2026-11-08T08:05:00-07:00",
-   "status": "upcoming",
-   "timezone": "America/Edmonton",
-   "lastSeen": "2026-11-29T07:30:17-07:00",
-   "venue": {
-    "name": "Renfrew Community Association",
-    "address": "811 Radford Rd NE"
-   }
-  },
   {
    "id": "fb:brcacalgary:swim-with-councillor-1219",
    "title": "Swim with the Councillor \u2014 Pool Party",
@@ -469,6 +392,25 @@
     "label": "Fridays",
     "seriesId": "renfrew-tiny-tots"
    }
+  },
+  {
+   "id": "cal:67t07oud",
+   "title": "Family Trivia Pub night",
+   "start": "2027-01-22T17:00:00-07:00",
+   "end": "2027-01-22T20:00:00-07:00",
+   "allDay": false,
+   "timezone": "America/Edmonton",
+   "neighborhood": "renfrew",
+   "category": "social",
+   "source": {
+    "kind": "calendar",
+    "name": "Renfrew CA Google Calendar",
+    "url": "https://www.renfrewyyc.ca/calendar"
+   },
+   "description": "Trivia night at the Renfrew CA pub; listed on the RCA calendar as a new entry.",
+   "firstSeen": "2026-12-26T07:03:07-07:00",
+   "lastSeen": "2026-12-26T07:30:26-07:00",
+   "status": "upcoming"
   },
   {
    "id": "gc:5691",
