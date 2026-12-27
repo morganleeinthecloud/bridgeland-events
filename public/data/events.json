@@ -1,62 +1,16 @@
 {
  "version": 1,
- "generatedAt": "2026-12-26T09:30:26-07:00",
- "scannedAt": "2026-12-26T09:30:26-07:00",
+ "generatedAt": "2026-12-27T07:30:26-07:00",
+ "scannedAt": "2026-12-27T07:30:26-07:00",
  "window": {
-  "from": "2026-12-19",
-  "to": "2027-02-23"
+  "from": "2027-01-06",
+  "to": "2027-02-26"
  },
  "counts": {
   "total": 32,
-  "new": 3
+  "new": 2
  },
  "events": [
-  {
-   "id": "fb:brcacalgary:swim-with-councillor-1219",
-   "title": "Swim with the Councillor \u2014 Pool Party",
-   "start": "2026-12-19T14:00:00-07:00",
-   "end": "2026-12-19T15:30:00-07:00",
-   "allDay": false,
-   "timezone": "America/Edmonton",
-   "neighborhood": "both",
-   "category": "family",
-   "venue": {
-    "name": "Inglewood Pool",
-    "address": "1527 17 Ave SE"
-   },
-   "description": "Family-friendly swim and activities hosted by Councillor Harrison Clark and the Ward 9 team, showing support for Inglewood Pool.",
-   "source": {
-    "kind": "facebook-page",
-    "name": "Bridgeland-Riverside Community Association",
-    "url": "https://www.facebook.com/BRCACalgary/"
-   },
-   "firstSeen": "2026-12-18T07:45:00-07:00",
-   "lastSeen": "2026-12-18T07:30:23-07:00",
-   "status": "upcoming"
-  },
-  {
-   "id": "gc:5325",
-   "title": "Live Music at the RCA Pub: T. Buckley",
-   "start": "2026-12-19T18:00:00-07:00",
-   "end": "2026-12-20T00:00:00-07:00",
-   "allDay": false,
-   "neighborhood": "renfrew",
-   "category": "social",
-   "venue": {
-    "name": "Renfrew Community Association",
-    "address": "811 Radford Rd NE"
-   },
-   "description": "Live music in the Renfrew pub with T. Buckley.",
-   "source": {
-    "kind": "community-site",
-    "name": "Renfrew Community Association (getcommunal)",
-    "url": "https://renfrew.getcommunal.com/parent_programs"
-   },
-   "firstSeen": "2026-11-09T08:15:00-07:00",
-   "status": "upcoming",
-   "timezone": "America/Edmonton",
-   "lastSeen": "2026-11-29T07:30:17-07:00"
-  },
   {
    "id": "web:brca-seniorgames-0106",
    "title": "Senior Games Day",
@@ -784,6 +738,56 @@
    "firstSeen": "2026-12-25T08:05:00-07:00",
    "lastSeen": "2026-12-25T07:30:26-07:00",
    "status": "upcoming"
+  },
+  {
+   "id": "gc:5819",
+   "title": "Community Pub Night",
+   "start": "2027-02-26T18:00:00-07:00",
+   "end": "2027-02-26T22:00:00-07:00",
+   "allDay": false,
+   "neighborhood": "renfrew",
+   "category": "social",
+   "venue": {
+    "name": "Renfrew Community Association \u2014 Social Room",
+    "address": "811 Radford Rd NE"
+   },
+   "description": "Relaxed Friday night pub night in the Renfrew Social Room, 6-10pm, downstairs in the Renfrew Community Association Hall.",
+   "source": {
+    "kind": "community-site",
+    "name": "Renfrew Community Association (getcommunal)",
+    "url": "https://renfrew.getcommunal.com/parent_programs"
+   },
+   "recurrence": {
+    "label": "weekly Fridays",
+    "seriesId": "renfrew-pub-night"
+   },
+   "firstSeen": "2026-12-27T08:05:00-06:00",
+   "status": "upcoming",
+   "timezone": "America/Edmonton",
+   "lastSeen": "2026-12-27T07:30:26-07:00"
+  },
+  {
+   "id": "gc:6098",
+   "title": "Jellybean Dance: February",
+   "start": "2027-02-26T18:00:00-07:00",
+   "end": "2027-02-26T21:00:00-07:00",
+   "allDay": false,
+   "neighborhood": "renfrew",
+   "category": "family",
+   "venue": {
+    "name": "Renfrew Community Association",
+    "address": "811 Radford Rd NE"
+   },
+   "description": "Family Jellybean Dance with music, dancing, prizes and concessions; the pub is open through the evening.",
+   "source": {
+    "kind": "community-site",
+    "name": "Renfrew Community Association (getcommunal)",
+    "url": "https://renfrew.getcommunal.com/parent_programs"
+   },
+   "firstSeen": "2026-12-27T08:05:00-06:00",
+   "status": "upcoming",
+   "timezone": "America/Edmonton",
+   "lastSeen": "2026-12-27T07:30:26-07:00"
   }
  ]
 }

@@ -209,6 +209,29 @@
    "name": "BRCA Hall (downstairs)"
   }
  },
+ "fb:brcacalgary:swim-with-councillor-1219": {
+  "allDay": false,
+  "category": "family",
+  "description": "Family-friendly swim and activities hosted by Councillor Harrison Clark and the Ward 9 team, showing support for Inglewood Pool.",
+  "end": "2026-12-19T15:30:00-07:00",
+  "firstSeen": "2026-12-18T07:45:00-07:00",
+  "id": "fb:brcacalgary:swim-with-councillor-1219",
+  "lastSeen": "2026-12-18T07:30:23-07:00",
+  "neighborhood": "both",
+  "source": {
+   "kind": "facebook-page",
+   "name": "Bridgeland-Riverside Community Association",
+   "url": "https://www.facebook.com/BRCACalgary/"
+  },
+  "start": "2026-12-19T14:00:00-07:00",
+  "status": "upcoming",
+  "timezone": "America/Edmonton",
+  "title": "Swim with the Councillor \u2014 Pool Party",
+  "venue": {
+   "address": "1527 17 Ave SE",
+   "name": "Inglewood Pool"
+  }
+ },
  "fb:brcacalgary:tripleb-yoga-1202": {
   "allDay": false,
   "category": "class",
@@ -392,6 +415,29 @@
   "status": "upcoming",
   "timezone": "America/Edmonton",
   "title": "Community Holiday Pageant",
+  "venue": {
+   "address": "811 Radford Rd NE",
+   "name": "Renfrew Community Association"
+  }
+ },
+ "gc:5325": {
+  "allDay": false,
+  "category": "social",
+  "description": "Live music in the Renfrew pub with T. Buckley.",
+  "end": "2026-12-20T00:00:00-07:00",
+  "firstSeen": "2026-11-09T08:15:00-07:00",
+  "id": "gc:5325",
+  "lastSeen": "2026-11-29T07:30:17-07:00",
+  "neighborhood": "renfrew",
+  "source": {
+   "kind": "community-site",
+   "name": "Renfrew Community Association (getcommunal)",
+   "url": "https://renfrew.getcommunal.com/parent_programs"
+  },
+  "start": "2026-12-19T18:00:00-07:00",
+  "status": "upcoming",
+  "timezone": "America/Edmonton",
+  "title": "Live Music at the RCA Pub: T. Buckley",
   "venue": {
    "address": "811 Radford Rd NE",
    "name": "Renfrew Community Association"
