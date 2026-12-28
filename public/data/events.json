@@ -1,16 +1,68 @@
 {
  "version": 1,
- "generatedAt": "2026-12-27T07:30:26-07:00",
- "scannedAt": "2026-12-27T07:30:26-07:00",
+ "generatedAt": "2026-12-28T07:30:27-07:00",
+ "scannedAt": "2026-12-28T07:30:27-07:00",
  "window": {
-  "from": "2027-01-06",
+  "from": "2026-12-29",
   "to": "2027-02-26"
  },
  "counts": {
-  "total": 32,
-  "new": 2
+  "total": 41,
+  "new": 9
  },
  "events": [
+  {
+   "id": "web:brca-walks-1229",
+   "title": "Bridgeland Walks",
+   "start": "2026-12-29T18:45:00-07:00",
+   "allDay": false,
+   "neighborhood": "bridgeland",
+   "category": "outdoors",
+   "venue": {
+    "name": "BRCA Hall",
+    "address": "917 Centre Ave NE"
+   },
+   "description": "Weekly neighbourhood walking group; meet at BRCA Hall.",
+   "source": {
+    "kind": "community-site",
+    "name": "Bridgeland-Riverside CA",
+    "url": "https://brcacalgary.org/"
+   },
+   "recurrence": {
+    "label": "every Tuesday",
+    "seriesId": "brca-bridgeland-walks"
+   },
+   "timezone": "America/Edmonton",
+   "firstSeen": "2026-12-28T07:05:00-07:00",
+   "lastSeen": "2026-12-28T07:30:27-07:00",
+   "status": "upcoming"
+  },
+  {
+   "id": "web:brca-walks-0105",
+   "title": "Bridgeland Walks",
+   "start": "2027-01-05T18:45:00-07:00",
+   "allDay": false,
+   "neighborhood": "bridgeland",
+   "category": "outdoors",
+   "venue": {
+    "name": "BRCA Hall",
+    "address": "917 Centre Ave NE"
+   },
+   "description": "Weekly neighbourhood walking group; meet at BRCA Hall.",
+   "source": {
+    "kind": "community-site",
+    "name": "Bridgeland-Riverside CA",
+    "url": "https://brcacalgary.org/"
+   },
+   "recurrence": {
+    "label": "every Tuesday",
+    "seriesId": "brca-bridgeland-walks"
+   },
+   "timezone": "America/Edmonton",
+   "firstSeen": "2026-12-28T07:05:00-07:00",
+   "lastSeen": "2026-12-28T07:30:27-07:00",
+   "status": "upcoming"
+  },
   {
    "id": "web:brca-seniorgames-0106",
    "title": "Senior Games Day",
@@ -135,6 +187,32 @@
    "status": "upcoming"
   },
   {
+   "id": "web:brca-walks-0112",
+   "title": "Bridgeland Walks",
+   "start": "2027-01-12T18:45:00-07:00",
+   "allDay": false,
+   "neighborhood": "bridgeland",
+   "category": "outdoors",
+   "venue": {
+    "name": "BRCA Hall",
+    "address": "917 Centre Ave NE"
+   },
+   "description": "Weekly neighbourhood walking group; meet at BRCA Hall.",
+   "source": {
+    "kind": "community-site",
+    "name": "Bridgeland-Riverside CA",
+    "url": "https://brcacalgary.org/"
+   },
+   "recurrence": {
+    "label": "every Tuesday",
+    "seriesId": "brca-bridgeland-walks"
+   },
+   "timezone": "America/Edmonton",
+   "firstSeen": "2026-12-28T07:05:00-07:00",
+   "lastSeen": "2026-12-28T07:30:27-07:00",
+   "status": "upcoming"
+  },
+  {
    "id": "gc:5882",
    "title": "Tiny Tots Co-op Playgroup",
    "start": "2027-01-15T11:30:00-07:00",
@@ -187,6 +265,32 @@
    "status": "upcoming",
    "timezone": "America/Edmonton",
    "lastSeen": "2026-12-10T07:30:21-07:00"
+  },
+  {
+   "id": "web:brca-walks-0119",
+   "title": "Bridgeland Walks",
+   "start": "2027-01-19T18:45:00-07:00",
+   "allDay": false,
+   "neighborhood": "bridgeland",
+   "category": "outdoors",
+   "venue": {
+    "name": "BRCA Hall",
+    "address": "917 Centre Ave NE"
+   },
+   "description": "Weekly neighbourhood walking group; meet at BRCA Hall.",
+   "source": {
+    "kind": "community-site",
+    "name": "Bridgeland-Riverside CA",
+    "url": "https://brcacalgary.org/"
+   },
+   "recurrence": {
+    "label": "every Tuesday",
+    "seriesId": "brca-bridgeland-walks"
+   },
+   "timezone": "America/Edmonton",
+   "firstSeen": "2026-12-28T07:05:00-07:00",
+   "lastSeen": "2026-12-28T07:30:27-07:00",
+   "status": "upcoming"
   },
   {
    "id": "web:brca-seniorgames-0120",
@@ -440,6 +544,32 @@
    "status": "upcoming"
   },
   {
+   "id": "web:brca-walks-0126",
+   "title": "Bridgeland Walks",
+   "start": "2027-01-26T18:45:00-07:00",
+   "allDay": false,
+   "neighborhood": "bridgeland",
+   "category": "outdoors",
+   "venue": {
+    "name": "BRCA Hall",
+    "address": "917 Centre Ave NE"
+   },
+   "description": "Weekly neighbourhood walking group; meet at BRCA Hall.",
+   "source": {
+    "kind": "community-site",
+    "name": "Bridgeland-Riverside CA",
+    "url": "https://brcacalgary.org/"
+   },
+   "recurrence": {
+    "label": "every Tuesday",
+    "seriesId": "brca-bridgeland-walks"
+   },
+   "timezone": "America/Edmonton",
+   "firstSeen": "2026-12-28T07:05:00-07:00",
+   "lastSeen": "2026-12-28T07:30:27-07:00",
+   "status": "upcoming"
+  },
+  {
    "id": "gc:5884",
    "title": "Tiny Tots Co-op Playgroup",
    "start": "2027-01-29T11:30:00-07:00",
@@ -512,6 +642,32 @@
    "status": "upcoming",
    "timezone": "America/Edmonton",
    "lastSeen": "2026-12-10T07:30:21-07:00"
+  },
+  {
+   "id": "web:brca-walks-0202",
+   "title": "Bridgeland Walks",
+   "start": "2027-02-02T18:45:00-07:00",
+   "allDay": false,
+   "neighborhood": "bridgeland",
+   "category": "outdoors",
+   "venue": {
+    "name": "BRCA Hall",
+    "address": "917 Centre Ave NE"
+   },
+   "description": "Weekly neighbourhood walking group; meet at BRCA Hall.",
+   "source": {
+    "kind": "community-site",
+    "name": "Bridgeland-Riverside CA",
+    "url": "https://brcacalgary.org/"
+   },
+   "recurrence": {
+    "label": "every Tuesday",
+    "seriesId": "brca-bridgeland-walks"
+   },
+   "timezone": "America/Edmonton",
+   "firstSeen": "2026-12-28T07:05:00-07:00",
+   "lastSeen": "2026-12-28T07:30:27-07:00",
+   "status": "upcoming"
   },
   {
    "id": "web:brca-seniorgames-0203",
@@ -591,6 +747,32 @@
    "lastSeen": "2026-12-15T07:30:23-07:00"
   },
   {
+   "id": "web:brca-walks-0209",
+   "title": "Bridgeland Walks",
+   "start": "2027-02-09T18:45:00-07:00",
+   "allDay": false,
+   "neighborhood": "bridgeland",
+   "category": "outdoors",
+   "venue": {
+    "name": "BRCA Hall",
+    "address": "917 Centre Ave NE"
+   },
+   "description": "Weekly neighbourhood walking group; meet at BRCA Hall.",
+   "source": {
+    "kind": "community-site",
+    "name": "Bridgeland-Riverside CA",
+    "url": "https://brcacalgary.org/"
+   },
+   "recurrence": {
+    "label": "every Tuesday",
+    "seriesId": "brca-bridgeland-walks"
+   },
+   "timezone": "America/Edmonton",
+   "firstSeen": "2026-12-28T07:05:00-07:00",
+   "lastSeen": "2026-12-28T07:30:27-07:00",
+   "status": "upcoming"
+  },
+  {
    "id": "gc:5817",
    "title": "Community Pub Night",
    "start": "2027-02-12T18:00:00-07:00",
@@ -616,6 +798,32 @@
    "status": "upcoming",
    "timezone": "America/Edmonton",
    "lastSeen": "2026-12-15T07:30:23-07:00"
+  },
+  {
+   "id": "web:brca-walks-0216",
+   "title": "Bridgeland Walks",
+   "start": "2027-02-16T18:45:00-07:00",
+   "allDay": false,
+   "neighborhood": "bridgeland",
+   "category": "outdoors",
+   "venue": {
+    "name": "BRCA Hall",
+    "address": "917 Centre Ave NE"
+   },
+   "description": "Weekly neighbourhood walking group; meet at BRCA Hall.",
+   "source": {
+    "kind": "community-site",
+    "name": "Bridgeland-Riverside CA",
+    "url": "https://brcacalgary.org/"
+   },
+   "recurrence": {
+    "label": "every Tuesday",
+    "seriesId": "brca-bridgeland-walks"
+   },
+   "timezone": "America/Edmonton",
+   "firstSeen": "2026-12-28T07:05:00-07:00",
+   "lastSeen": "2026-12-28T07:30:27-07:00",
+   "status": "upcoming"
   },
   {
    "id": "web:brca-seniorgames-0217",
@@ -737,6 +945,32 @@
    },
    "firstSeen": "2026-12-25T08:05:00-07:00",
    "lastSeen": "2026-12-25T07:30:26-07:00",
+   "status": "upcoming"
+  },
+  {
+   "id": "web:brca-walks-0223",
+   "title": "Bridgeland Walks",
+   "start": "2027-02-23T18:45:00-07:00",
+   "allDay": false,
+   "neighborhood": "bridgeland",
+   "category": "outdoors",
+   "venue": {
+    "name": "BRCA Hall",
+    "address": "917 Centre Ave NE"
+   },
+   "description": "Weekly neighbourhood walking group; meet at BRCA Hall.",
+   "source": {
+    "kind": "community-site",
+    "name": "Bridgeland-Riverside CA",
+    "url": "https://brcacalgary.org/"
+   },
+   "recurrence": {
+    "label": "every Tuesday",
+    "seriesId": "brca-bridgeland-walks"
+   },
+   "timezone": "America/Edmonton",
+   "firstSeen": "2026-12-28T07:05:00-07:00",
+   "lastSeen": "2026-12-28T07:30:27-07:00",
    "status": "upcoming"
   },
   {
